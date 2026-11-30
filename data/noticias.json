@@ -1,6 +1,6 @@
 {
-  "generado": "2026-11-29T19:00:55.277Z",
-  "total": 22,
+  "generado": "2026-11-30T03:57:55.840Z",
+  "total": 24,
   "fuentes": [
     {
       "nombre": "Distrito T4",
@@ -29,6 +29,24 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "¡La solidaridad no tiene fronteras ni distancias!",
+      "resumen": "Un recorrido por Puerto Natales, Punta Arenas, Porvenir y Puerto Williams busca movilizar a la comunidad regional para apoyar la 39ª Edición de las Jornadas por la Rehabilitación en Magallanes.",
+      "enlace": "https://leonest4.cl/noticias/la-solidaridad-no-tiene-fronteras-ni-distancias",
+      "fecha": "2026-11-18T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/la-solidaridad-no-tiene-fronteras-ni-distancias-20261118160726-a438a9.webp"
+    },
+    {
+      "titulo": "Nancy Echeverría Silva: una vida de compromiso con el Leonismo",
+      "resumen": "El Distrito T-4 recuerda con cariño y gratitud a quien dedicó parte importante de su vida al servicio leonístico, dejando un valioso legado en el Club de Leones Valdivia Isla Teja.",
+      "enlace": "https://leonest4.cl/noticias/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonismo",
+      "fecha": "2026-11-08T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonism-20261108111217-06edc2.webp"
+    },
     {
       "titulo": "Learning to Live with Diabetes",
       "resumen": "Life with type 1 diabetes (T1D) can be very difficult for children. The level of responsibility required for managing the disease, including constant blood sugar monitoring, can be extremely overwhelming for people so young. The D",
@@ -82,6 +100,15 @@
       "fuente": "OvejeroNoticias",
       "tipo": "prensa",
       "imagen": "https://www.ovejeronoticias.cl/wp-content/uploads/2026/10/donacionfrazadas.jpg"
+    },
+    {
+      "titulo": "Con profundo pesar despedimos al león César Sánchez Neira",
+      "resumen": "Hoy despedimos a quien dejó una huella imborrable entre quienes tuvieron la dicha de conocerlo. Su recuerdo, sus enseñanzas y el cariño compartido permanecerán siempre en nuestros corazones.",
+      "enlace": "https://leonest4.cl/noticias/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira",
+      "fecha": "2026-09-26T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira-20260926182519-1e7cac.webp"
     },
     {
       "titulo": "LCIF’s Rapid Response to Ebola",
@@ -171,7 +198,7 @@
       "fecha": "2026-04-06T07:00:00.000Z",
       "fuente": "laprensa.com.uy",
       "tipo": "prensa",
-      "imagen": "assets/img/noticias-respaldo.jpg"
+      "imagen": "https://laprensa.com.uy/images/articulos/2026/04/06/WhatsApp_Image_2026-04-03_at_1.42.13_PM.jpeg#joomlaImage://local-images/articulos/2026/04/06/WhatsApp_Image_2026-04-03_at_1.42.13_PM.jpeg?width=720&height=768"
     },
     {
       "titulo": "El viernes 27 de junio, en la sede del Club de Leones de Puerto Varas, se llevó a cabo la transmisión de mando del Club de Leones de Puerto Varas donde hizo entrega del mando el León Osvaldo Emhart Vicencio al nuevo presidente periodo 2025- 2026 L",
@@ -217,15 +244,6 @@
       "fuente": "araucanianoticias.cl",
       "tipo": "prensa",
       "imagen": "https://araucanianoticias.cl/wp-content/uploads/2018/03/image-6.png"
-    },
-    {
-      "titulo": "UACh y Club de Leones firman convenio de colaboración – Noticias UACh",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS1Q2WHdwZWxhaHhfYmtlNEtLSjFzSElLZHhiS3UyYm53ZVlKelZoZFkyeUZFMFJaaTFEdGNla3NBak9FcmNLR2w2clJlZ0g3bTVJbjN1dl8zWmpPcXV3RmhTS0MwQU8yNGp1WW1xQ2N5M3M2cm1FRS00SGJPNVVaVUdB?oc=5",
-      "fecha": "2016-12-07T08:00:00.000Z",
-      "fuente": "Universidad Austral de Chile",
-      "tipo": "prensa",
-      "imagen": "assets/img/noticias-respaldo.jpg"
     }
   ]
 }
