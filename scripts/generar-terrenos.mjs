@@ -111,7 +111,7 @@ function cabeza({ titulo, descripcion, canonica, imagen, tipo = 'article', json,
 </header>
 `;
 }
-const pie = `<footer><div class="wrap"><span>${CLUB} · Distrito T-4 · Nosotros Servimos</span><a href="/">Ir al sitio principal</a></div></footer>
+const pie = `<footer><div class="wrap"><span>${CLUB} · Distrito T-4 · Nosotros Servimos</span><span><a href="/voluntariado-temuco.html">Voluntariado en Temuco</a> · <a href="/">Ir al sitio principal</a></span></div></footer>
 <script src="/assets/js/visitas.js?v=2" defer></script>
 </body>
 </html>
@@ -274,7 +274,7 @@ fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), mapa2);
 <h2>¿Qué es el Club de Leones?</h2>
 <p>Los clubes de Leones forman parte de Lions Clubs International, una red mundial de clubes de servicio fundada en 1917 por Melvin Jones. Cada club reúne a vecinas y vecinos que, como voluntarios, trabajan por su comunidad bajo el lema «Nosotros Servimos». En Temuco, nuestro club sirve desde ${anio}.</p>
 <h2>Voluntariado en Temuco</h2>
-<p>Si buscas hacer voluntariado en Temuco, puedes sumarte a nuestras campañas de salud, visión, diabetes, cáncer infantil y ayuda a familias, o colaborar con donaciones. Escríbenos y te contamos cómo participar.</p>
+<p>Si buscas hacer voluntariado en Temuco, puedes sumarte a nuestras campañas de salud, visión, diabetes, cáncer infantil y ayuda a familias, o colaborar con donaciones. <a href="/voluntariado-temuco.html">Así puedes sumarte como voluntario</a>.</p>
 ${causas.length ? `<h2>Nuestras causas</h2>\n<ul>${causas.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>\n` : ''}<h2>Lo que hacemos en terreno</h2>
 <ul>
 ${ultimos.map((p) => `<li><a href="/terreno/${p.__slug}.html">${esc(p.titulo)}</a>${p.fecha ? ` (${esc(fechaLarga(p.fecha))})` : ''}</li>`).join('\n')}
@@ -360,4 +360,71 @@ ${lista.filter((x) => x !== a).slice(0, 3).map((o) => { const fo = archivoDeFoto
   }
   fs.writeFileSync(path.join(RAIZ, 'index.html'), ix);
   console.log(`Preguntas frecuentes: ${faq.length}.`);
+}
+
+/* ───────── página «Voluntariado en Temuco» (/voluntariado-temuco.html) ─────────
+   Responde a quien busca voluntariado en Temuco. Todo sale de contenido.json, así se mantiene al día. */
+{
+  const I = D.identidad || {}, C = D.contacto || {}, T = D.textos || {};
+  const anio = String(I.fundacion || '1983').slice(0, 4);
+  const url = `${SITIO}/voluntariado-temuco.html`;
+  const faq = (D.faq || []).filter((q) => q && plano(q.pregunta) && plano(q.respuesta));
+  const resp = (re) => { const q = faq.find((x) => re.test(plano(x.pregunta))); return q ? plano(q.respuesta) : ''; };
+  const causas = (D.causas || []).filter((c) => plano(c.titulo));
+  const club = ((T.club && T.club.parrafos) || []).map((p) => plano(String(p).replace(/<[^>]+>/g, ''))).filter(Boolean);
+  const recientes = proyectos.slice(0, 6);
+  const correo = C.email || 'info@clta.cl';
+  const descripcion = corta(`Voluntariado en Temuco con el ${CLUB}: salud, visión, diabetes, cáncer infantil, hambre y ayuda a familias. Reuniones ${plano(C.horario)}. Súmate.`, 158);
+  const imagenOg = recientes[0] && archivoDeFoto(recientes[0].imagen) ? urlFoto(archivoDeFoto(recientes[0].imagen)) : `${SITIO}/assets/img/compartir.jpg`;
+  const json = [
+    { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Voluntariado en Temuco', url, description: descripcion, inLanguage: 'es-CL',
+      about: { '@type': 'NGO', name: CLUB, url: `${SITIO}/`, email: correo, address: { '@type': 'PostalAddress', addressLocality: 'Temuco', addressRegion: 'La Araucanía', addressCountry: 'CL' } } },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITIO}/` },
+      { '@type': 'ListItem', position: 2, name: 'Voluntariado en Temuco', item: url }] }
+  ];
+  const h2 = (t) => `<h2 style="font:400 clamp(1.6rem,3vw,2.2rem)/1.15 var(--f-tit);margin:2.6rem 0 .9rem">${t}</h2>`;
+  const pasos = [
+    ['Escríbenos', `Cuéntanos quién eres y en qué te gustaría ayudar, por el <a href="/#contacto">formulario de contacto</a> o a <a href="mailto:${esc(correo)}">${esc(correo)}</a>.`],
+    ['Ven a una sesión', `Te invitamos a una de nuestras reuniones: ${esc(plano(C.horario))}${C.direccion ? `, en ${esc(plano(C.direccion))}` : ''}.`],
+    ['Súmate a una actividad', 'Participa en un operativo, una campaña o una entrega. Cada persona aporta según su tiempo y su realidad.'],
+    ['Hazte socio, si quieres', esc(resp(/socio/i)) || 'Si quieres comprometerte más, puedes ingresar como socio del club.']
+  ];
+  let h = cabeza({ titulo: `Voluntariado en Temuco | ${CLUB}`, descripcion, canonica: url, imagen: imagenOg, tipo: 'website', json, volver: ['/', 'Ir al sitio principal'] });
+  h += `<main>
+<section class="hero hero--simple"><div class="hero__txt wrap"><div class="chips"><span class="chip">Desde ${anio}</span><span class="chip chip--l">Temuco · La Araucanía</span></div>
+<h1>Voluntariado en Temuco</h1>
+<p class="hero__bajada">¿Quieres ayudar en tu ciudad? En el ${CLUB} vecinas y vecinos de Temuco donamos nuestro tiempo para ir en ayuda de quien más lo necesita. No hace falta experiencia: solo ganas de servir.</p>
+<p style="margin-top:1.4rem;display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn" href="/#unete">Quiero sumarme</a><a class="btn btn--l" href="mailto:${esc(correo)}?subject=${encodeURIComponent('Quiero ser voluntario')}">Escribir un correo</a></p>
+</div></section>
+<article class="relato estrecho">
+${h2('Por qué sumarte al Club de Leones')}
+${club.map((p) => `<p>${esc(p)}</p>`).join('\n')}
+${h2('Dónde puedes ayudar')}
+<ul style="padding-left:1.2rem">
+${causas.map((c) => `<li style="margin:.5rem 0"><b>${esc(c.titulo)}.</b> ${esc(c.texto)}</li>`).join('\n')}
+</ul>
+${h2('Cómo sumarte, paso a paso')}
+<ol style="padding-left:1.2rem">
+${pasos.map(([t, d]) => `<li style="margin:.7rem 0"><b>${t}.</b> ${d}</li>`).join('\n')}
+</ol>
+${h2('Lo que necesitas saber')}
+${[[/cu[aá]ndo y d[oó]nde/i, '¿Cuándo y dónde nos reunimos?'], [/profesi[oó]n|edad/i, '¿Hay requisitos de edad o profesión?'], [/tiempo/i, '¿Cuánto tiempo requiere?'], [/dinero/i, '¿A dónde va lo que se recauda?']].map(([re, t]) => resp(re) ? `<h3 style="font:600 1.05rem/1.3 var(--f-txt);margin:1.4rem 0 .4rem">${t}</h3>\n<p>${esc(resp(re))}</p>` : '').join('\n')}
+${h2('Otras formas de ayudar')}
+<p>Si no puedes comprometer tiempo, también puedes <a href="/#dona">colaborar con una donación</a>. ${resp(/empresa/i) ? `Las empresas también pueden auspiciar una campaña: ${esc(resp(/empresa/i).replace(/^Por supuesto\.\s*/, '').replace(/^./, (x) => x.toLowerCase()))} ` : ''}Y si conoces a alguien que necesita ayuda, ${esc((resp(/solicitar ayuda/i) || '').replace(/^Sí\.\s*/, '').replace(/^./, (x) => x.toLowerCase()))}</p>
+${h2('Lo que hicimos hace poco')}
+<p>Así se ve el voluntariado en la práctica. Estas son algunas de nuestras últimas actividades en terreno:</p>
+<ul style="padding-left:1.2rem">
+${recientes.map((p) => `<li style="margin:.5rem 0"><a href="/terreno/${p.__slug}.html">${esc(p.titulo)}</a>${p.fecha ? ` · ${esc(fechaLarga(p.fecha))}` : ''}${p.personas ? ` · ${esc(p.personas)} personas beneficiadas` : ''}</li>`).join('\n')}
+</ul>
+<p><a href="/terreno/">Ver todo el trabajo en terreno</a></p>
+</article>
+<section class="unete estrecho"><div><h2>¿Te sumas?</h2><p>Escríbenos y te invitamos a nuestra próxima sesión.</p></div><a class="btn" href="/#unete">Quiero ser voluntario</a></section>
+</main>
+` + pie;
+  fs.writeFileSync(path.join(RAIZ, 'voluntariado-temuco.html'), h);
+  let m = leer('sitemap.xml').replace(/\s*<!-- voluntariado:inicio -->[\s\S]*?<!-- voluntariado:fin -->/, '');
+  m = m.replace('  <!-- articulos:inicio -->', `  <!-- voluntariado:inicio -->\n  <url>\n    <loc>${url}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <!-- voluntariado:fin -->\n  <!-- articulos:inicio -->`);
+  fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), m);
+  console.log('Página de voluntariado lista.');
 }

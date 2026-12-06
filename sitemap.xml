@@ -25,6 +25,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
+  <!-- voluntariado:inicio -->
+  <url>
+    <loc>https://clta.cl/voluntariado-temuco.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- voluntariado:fin -->
   <!-- articulos:inicio -->
   <url>
     <loc>https://clta.cl/blog/noviembre-2026-el-servicio-que-no-salio-en-fotos.html</loc>
