@@ -1,7 +1,7 @@
 {
   "_comentario": "Este archivo lo escribe el PANEL DE ADMINISTRACIÓN (admin.html). Contiene todos los textos editables del sitio. No hace falta abrirlo a mano: si lo editas aquí y te equivocas en una coma, el sitio simplemente vuelve a los textos de index.html.",
   "version": 1,
-  "actualizado": "2026-12-06T01:42:37.712Z",
+  "actualizado": "2026-12-06T01:48:08.308Z",
   "identidad": {
     "nombre": "Club de Leones Temuco Antumalal",
     "nombreCorto": "Leones Antumalal",
@@ -289,6 +289,21 @@
     }
   ],
   "proyectos": [
+    {
+      "idLions": "SA-10642058",
+      "tag": "Salud · Diabetes",
+      "titulo": "Diabetes: pesquisa y educación en el parque Isla Cautín",
+      "texto": "En el parque Isla Cautín realizamos exámenes de glucosa y el test de Findrisk, conversamos sobre cómo prevenir la diabetes y entregamos agua y fruta. Llegamos a unas 120 personas de Temuco.",
+      "imagen": "assets/img/proyectos/diabetes-isla-cautin-1.jpg",
+      "foto2": "assets/img/proyectos/diabetes-isla-cautin-2.jpg",
+      "enlace": "#contacto",
+      "ancho": false,
+      "fecha": "2026-11-28",
+      "id": "diabetes-pesquisa-y-educacion-en-el-parque-isla-cautin",
+      "lugar": "Parque Isla Cautín, Temuco",
+      "personas": "120",
+      "cuerpo": "El sábado 28 de noviembre, entre las 09:30 y las 14:00 horas, instalamos nuestro puesto en el parque Isla Cautín, en Temuco, para una jornada dedicada a la diabetes. La actividad fue coordinada por la mesa intersectorial de salud de la Seremi de Salud de La Araucanía, junto a otras instituciones que también montaron sus carpas.\n\nQuienes se acercaron pudieron hacerse un hemoglucotest, el examen rápido que mide la glucosa en la sangre, y responder el test de Findrisk, que estima el riesgo de desarrollar diabetes tipo 2. A cada persona le entregamos además orientación para prevenir la enfermedad, junto con agua mineral y fruta fresca.\n\nEntre socios y personas que no son parte del club, fuimos quince voluntarios y atendimos a cerca de 120 vecinos y vecinas de Temuco. Detectar a tiempo la diabetes, una de las causas que como Lions nos convoca, puede cambiar la vida de una persona."
+    },
     {
       "idLions": "SA-10606872",
       "tag": "Hambre",
