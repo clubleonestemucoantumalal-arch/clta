@@ -1,7 +1,7 @@
 {
   "_comentario": "Este archivo lo escribe el PANEL DE ADMINISTRACIÓN (admin.html). Contiene todos los textos editables del sitio. No hace falta abrirlo a mano: si lo editas aquí y te equivocas en una coma, el sitio simplemente vuelve a los textos de index.html.",
   "version": 1,
-  "actualizado": "2026-11-17T02:00:53.121Z",
+  "actualizado": "2026-12-06T01:40:22.270Z",
   "identidad": {
     "nombre": "Club de Leones Temuco Antumalal",
     "nombreCorto": "Leones Antumalal",
@@ -289,6 +289,20 @@
     }
   ],
   "proyectos": [
+    {
+      "idLions": "SA-10607068",
+      "tag": "Servicio humanitario",
+      "titulo": "Un aporte para reparar la casa de una familia en Padre Las Casas",
+      "texto": "Entregamos un aporte a una familia de Padre Las Casas para el arreglo de su vivienda, que presentaba necesidades de reparación. La ayuda beneficia a sus cuatro integrantes.",
+      "imagen": "assets/img/proyectos/arreglo-vivienda-padre-las-casas.jpg",
+      "enlace": "#contacto",
+      "ancho": false,
+      "fecha": "2026-11-11",
+      "id": "un-aporte-para-reparar-la-casa-de-una-familia-en-padre-las-casas",
+      "lugar": "Padre Las Casas",
+      "personas": "4",
+      "cuerpo": "El miércoles 11 de noviembre entregamos un aporte a una familia de Padre Las Casas para el arreglo de su casa. La vivienda presentaba necesidades de reparación que la familia no podía cubrir por sí sola.\n\nEl caso fue gestionado por los Leones Escobar y Saravia, quienes acompañaron la entrega. En esta actividad participaron también personas que no son socias del club, sumándose a este gesto de comunidad.\n\nCon esta ayuda, las cuatro personas que forman la familia podrán mejorar el lugar donde viven. Para nosotros, un hogar en buenas condiciones es el punto de partida para todo lo demás."
+    },
     {
       "idLions": "SA-10567533",
       "tag": "Salud · Diabetes",
