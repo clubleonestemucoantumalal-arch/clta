@@ -1,7 +1,7 @@
 {
   "_comentario": "Este archivo lo escribe el PANEL DE ADMINISTRACIÓN (admin.html). Contiene todos los textos editables del sitio. No hace falta abrirlo a mano: si lo editas aquí y te equivocas en una coma, el sitio simplemente vuelve a los textos de index.html.",
   "version": 1,
-  "actualizado": "2026-12-06T01:51:12.933Z",
+  "actualizado": "2026-12-06T01:54:29.940Z",
   "identidad": {
     "nombre": "Club de Leones Temuco Antumalal",
     "nombreCorto": "Leones Antumalal",
@@ -940,6 +940,19 @@
     }
   ],
   "articulos": [
+    {
+      "id": "noviembre-2026-el-servicio-que-no-salio-en-fotos",
+      "tag": "Resumen del mes",
+      "titulo": "Noviembre: el servicio que no salió en las fotos",
+      "texto": "Lentes para niños y jóvenes, el Cartel de la Paz, Lions Quest en el Liceo Gabriela Mistral y una campaña sobre diabetes en redes sociales. Repasamos las acciones de noviembre que no alcanzaron a quedar registradas en imágenes.",
+      "fecha": "2026-11-30",
+      "autor": "",
+      "imagen": "assets/img/proyectos/diabetes-isla-cautin-2.jpg",
+      "video": "",
+      "videoCredito": "",
+      "cuerpo": "No todo el trabajo de un club de Leones queda en una fotografía. Muchas de nuestras acciones ocurren en una consulta, en una sala de clases o en una conversación, y no siempre hay una cámara a mano. Por eso, junto a las actividades de noviembre que ya contamos en «Lo que hacemos en terreno», queremos dejar registro de estas otras, igual de importantes, que también reportamos a Lions International.\n\n## Ver mejor para vivir mejor\n\nLa visión es una de las causas históricas de Lions en el mundo, y en noviembre tuvo un lugar especial en nuestra agenda.\n\nEl 12 de noviembre entregamos lentes a una persona con trastornos visuales. El 15 de noviembre apoyamos a un paciente de 11 años con una evaluación médica y sus lentes, para que pueda ver bien en su día a día. Y entre el 23 y el 27 de noviembre donamos lentes a jóvenes que los necesitaban.\n\nUnos lentes pueden parecer algo pequeño, pero para un niño o un joven significan leer la pizarra, estudiar sin dolor de cabeza y no quedarse atrás.\n\n## Juventud: paz y habilidades para la vida\n\nEl 5 de noviembre evaluamos los trabajos del concurso Cartel de la Paz y elegimos al ganador. Es el cierre de un proceso que comenzó en octubre en los colegios de la zona, donde los estudiantes plasmaron en dibujos lo que significa la paz para ellos.\n\nDurante todo el mes, además, seguimos con Lions Quest en el Liceo Gabriela Mistral de Temuco. Este programa de Lions trabaja con los estudiantes habilidades para la vida, como la convivencia, la toma de decisiones y el cuidado de uno mismo.\n\n## Diabetes: informar también es servir\n\nEntre el 13 y el 16 de noviembre, en torno al Día Mundial de la Diabetes, difundimos en redes sociales mensajes de prevención sobre esta enfermedad. Fue el complemento de las actividades en terreno del mes: la Corrida por la Diabetes en el Desafío del Budi y la jornada de pesquisa y educación en el parque Isla Cautín.\n\n## La vida del club\n\nEl 9 y el 23 de noviembre nos reunimos en nuestras dos reuniones plenarias del mes. En ellas organizamos las actividades y revisamos el trabajo del club.\n\n## Un mes de mucho trabajo\n\nSumadas a la Corrida Saludable, la Corrida por la Diabetes, el aporte para reparar una vivienda en Padre Las Casas, la paella anual, la jornada sobre diabetes en Isla Cautín y las 450 cajas de alimentos para Navidad, estas acciones muestran un noviembre intenso para nuestro club.\n\nGracias a cada socio y socia, y a todas las personas que se sumaron. Si quiere ser parte de este trabajo, puede escribirnos desde el formulario de contacto de este sitio.",
+      "cita": "No todo el trabajo de un club de Leones queda en una fotografía."
+    },
     {
       "id": "dia-mundial-de-la-diabetes-prevencion",
       "tag": "Salud · Día Mundial de la Diabetes",
