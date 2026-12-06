@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T19:07:19.407Z",
+  "generado": "2026-12-06T03:42:12.307Z",
   "total": 24,
   "fuentes": [
     {
@@ -109,15 +109,6 @@
       "fuente": "lavozdepucon",
       "tipo": "prensa",
       "imagen": "https://us-mia-1.linodeobjects.com/lavozdepucon/2026/10/ggOY42eK-roberto_bravo-986x600.png"
-    },
-    {
-      "titulo": "Club de Leones impulsan operativo médico en Pitrufquén para ayudar a reducir lista de espera",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3hpM1lwekQ5ZTVvd0pBeUJXVDJFamNJMk40OXhrZlhheERkTmZQWEU3aWRqWmV5cWVCeXQ1a1MxWGNxNXlkRm9aamkzQWp6R2RlSEtqSnhRNmJxa1pNSklGOG8xOXI5ZTBzQjBYZkFNUXExS3MySW9RVzNMNlFfVnNUVXk3TTl4Y3ZrV2xrTl9GOFo5cjFPeVljUTlIS3BwQVVCZkRFV3lvQ0FtSWxjR2JhUF9LY1lQVXlj0gG7AUFVX3lxTE43eGkzWXB6RDllNW93SkF5QldUMkVqY0kyTjQ5eGtmWGF4RGROZlBYRTdpZGpaZXlxZUJ5dDVrUzFYY3E1eWRGb1pqaTNBanpHZGVIS2pKeFE2YnFrWk1KSUY4bzE5cjllMHNCMFhmQU1RcTFLczJJb1FXM0w2UV9Wc1RVeTdNOXhjdmtXbGtOX0Y4WjlyMU95WWNROUhLcHBBVUJmREVXeW9DQW1JbGNHYmFQX0tjWVBVeWM?oc=5",
-      "fecha": "2026-10-17T07:00:00.000Z",
-      "fuente": "NDS - Noticias del Sur",
-      "tipo": "prensa",
-      "imagen": "https://noticiasdelsur.cl/wp-content/uploads/2026/10/1001598822-scaled-1.jpg"
     },
     {
       "titulo": "Expanding Vision Care Across India with US$1.8 Million in LCIF Grant Funding",
@@ -244,6 +235,15 @@
       "fuente": "home.doe.cl",
       "tipo": "prensa",
       "imagen": "https://actualidadjuridica.doe.cl/wp-content/uploads/2022/07/shutterstock_1607267161.jpg"
+    },
+    {
+      "titulo": "Sede Puerto Montt: Centro Clínico y Comunitario de la UACh recibió a gobernador distrital del Leonismo",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTZITmpjY1FTME9XakZWN1ZTN2tfMkY1NkdNY0xjeXR0TE5IaDlKVEJ2UTNPZ0N2a3dRMDI2d3hUN2J3bzdJLXV4azBGcEpkUkhENTMyOHFxUzByeTZ5aHBaTlZrM0NJMGxNNkJTVU1TX2tIdy1PYVNlbWhuNW1oLVZyQUY3YVYzRGR0MHRVTW00azIteUNoOU5CQmNNaGREUEhmc3hremNHWVlaSlU5anI2eFVYV2QwOEk4RHhoTDdyTmM?oc=5",
+      "fecha": "2021-11-30T08:00:00.000Z",
+      "fuente": "Universidad Austral de Chile",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
     }
   ]
 }
