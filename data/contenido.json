@@ -1,7 +1,7 @@
 {
   "_comentario": "Este archivo lo escribe el PANEL DE ADMINISTRACIÓN (admin.html). Contiene todos los textos editables del sitio. No hace falta abrirlo a mano: si lo editas aquí y te equivocas en una coma, el sitio simplemente vuelve a los textos de index.html.",
   "version": 1,
-  "actualizado": "2026-12-06T01:40:22.270Z",
+  "actualizado": "2026-12-06T01:42:37.712Z",
   "identidad": {
     "nombre": "Club de Leones Temuco Antumalal",
     "nombreCorto": "Leones Antumalal",
@@ -289,6 +289,20 @@
     }
   ],
   "proyectos": [
+    {
+      "idLions": "SA-10606872",
+      "tag": "Hambre",
+      "titulo": "Paella anual: 300 porciones para seguir sirviendo",
+      "texto": "Como cada año, los socios cocinamos y vendimos nuestra tradicional paella: 300 porciones preparadas en dos grandes paelleras. Lo recaudado irá a las obras del club y a futuras actividades contra el hambre.",
+      "imagen": "assets/img/proyectos/paella-anual-2026.jpg",
+      "enlace": "#contacto",
+      "ancho": false,
+      "fecha": "2026-11-13",
+      "id": "paella-anual-300-porciones-para-seguir-sirviendo",
+      "lugar": "Melbury, Temuco",
+      "personas": "300",
+      "cuerpo": "El viernes 13 y el sábado 14 de noviembre volvimos a encender los fuegos para una de nuestras tradiciones más queridas: la paella anual del club. Nos reunimos en el quincho del León Gorena, en Melbury, Temuco, bajo la tutela del León Enrique Troncoso, que guió cada paso de la preparación.\n\nEl trabajo fue de todos. Los socios participamos desde conseguir los insumos hasta picarlos, prepararlos y cocinarlos. En dos paelleras de 150 porciones cada una preparamos 300 porciones de medio kilo, que salieron a la venta para quienes quisieron sumarse a esta causa.\n\nLo recaudado se destinará a las obras del club y a futuras actividades contra el hambre, una de las causas que como Lions nos convoca. Cada plato vendido se convierte así en ayuda para quienes más lo necesitan."
+    },
     {
       "idLions": "SA-10607068",
       "tag": "Servicio humanitario",
