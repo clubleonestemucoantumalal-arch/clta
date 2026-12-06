@@ -68,7 +68,7 @@ proyectos.forEach((p) => { let s = idDe(p) || 'historia', k = s, n = 2; while (u
 const SOBRE = 'El Club de Leones Temuco Antumalal es una organización de servicio voluntario, fundada en 1983 en Temuco (La Araucanía) y parte de Lions Clubs International. Trabajamos en salud, niñez, adultos mayores y apoyo a familias vulnerables.';
 
 /* ───────── cabecera y pie comunes ───────── */
-function cabeza({ titulo, descripcion, canonica, imagen, tipo = 'article', json }) {
+function cabeza({ titulo, descripcion, canonica, imagen, tipo = 'article', json, volver = ['/terreno/', 'Todo el trabajo en terreno'] }) {
   return `<!DOCTYPE html>
 <html lang="es-CL">
 <head>
@@ -107,7 +107,7 @@ function cabeza({ titulo, descripcion, canonica, imagen, tipo = 'article', json 
   <a class="barra__marca" href="/" aria-label="${CLUB}, inicio">
     <img src="/assets/img/lions-international.png" alt="" width="48" height="48"><span>Leones Temuco Antumalal</span>
   </a>
-  <a class="pill" href="/terreno/">&larr; Todo el trabajo en terreno</a>
+  <a class="pill" href="${volver[0]}">&larr; ${volver[1]}</a>
 </header>
 `;
 }
@@ -289,3 +289,75 @@ ${art.length ? `<h2>Blog</h2>\n<ul>\n${art.map((a) => `<li><a href="/articulo.ht
   fs.writeFileSync(path.join(RAIZ, 'index.html'), idx);
 }
 console.log('Fotos sueltas, artículos en el sitemap y texto de portada listos.');
+
+/* ───────── una página real por artículo del blog: /blog/<id>.html ───────── */
+{
+  const dirB = path.join(RAIZ, 'blog');
+  fs.mkdirSync(dirB, { recursive: true });
+  const hechos = new Set();
+  const lista = articulos.slice().sort((a, b) => String(b.fecha || '').localeCompare(String(a.fecha || '')));
+  lista.forEach((a) => {
+    const id = a.id || slug(a.titulo);
+    const titulo = plano(a.titulo);
+    const url = `${SITIO}/blog/${id}.html`;
+    const foto = archivoDeFoto(a.imagen);
+    const imagenOg = foto ? urlFoto(foto) : `${SITIO}/assets/img/compartir.jpg`;
+    const resumen = plano(a.texto) || corta(a.cuerpo, 150);
+    const bloques = String(a.cuerpo || a.texto || '').split(/\n\s*\n/).map((t) => t.trim()).filter(Boolean);
+    const fuentes = Array.isArray(a.fuentes) ? a.fuentes.filter((x) => x && (x.texto || x.url)) : [];
+    const json = [
+      { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: corta(titulo, 110), description: resumen, inLanguage: 'es-CL',
+        ...(a.fecha ? { datePublished: a.fecha, dateModified: a.fecha } : {}), image: [imagenOg], mainEntityOfPage: url,
+        author: plano(a.autor) ? { '@type': 'Person', name: plano(a.autor) } : { '@type': 'Organization', name: CLUB, url: `${SITIO}/` },
+        publisher: { '@type': 'Organization', name: CLUB, logo: { '@type': 'ImageObject', url: `${SITIO}/assets/img/lions-international.png` } } },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITIO}/` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITIO}/articulos.html` },
+        { '@type': 'ListItem', position: 3, name: titulo, item: url }] }
+    ];
+    let h = cabeza({ titulo: `${titulo} | ${titulo.length > 38 ? 'Leones Temuco Antumalal' : CLUB}`, descripcion: corta(`${resumen} ${CLUB}, Temuco.`, 158), canonica: url, imagen: imagenOg, json, volver: ['/articulos.html', 'Blog Leones Antumalal'] });
+    h += `<main>
+<section class="hero${foto ? '' : ' hero--simple'}">
+${foto ? `  <div class="hero__img"><img src="/${foto.replace(/^\//, '')}" alt="${esc(titulo)}" fetchpriority="high"></div>\n` : ''}  <div class="hero__txt wrap">
+    <div class="chips">${a.fecha ? `<span class="chip">${esc(fechaLarga(a.fecha))}</span>` : ''}${a.tag ? `<span class="chip chip--l">${esc(a.tag)}</span>` : ''}</div>
+    <h1>${esc(titulo)}</h1>
+    <p class="hero__bajada">${esc(resumen)}</p>${plano(a.autor) ? `\n    <p class="hero__bajada">Por ${esc(a.autor)}</p>` : ''}
+  </div>
+</section>
+<article class="relato estrecho">
+${bloques.map((t, k) => (/^##\s/.test(t) ? `<h2 style="font:400 clamp(1.5rem,3vw,2rem)/1.15 var(--f-tit);margin:2.2rem 0 .8rem">${esc(t.replace(/^##\s+/, ''))}</h2>` : `<p>${esc(t)}</p>`) + (k === Math.ceil(bloques.length / 2) - 1 && a.cita ? `\n<blockquote class="cita">${esc(a.cita)}</blockquote>` : '')).join('\n')}
+${a.enlace ? `<p><a href="${esc(a.enlace)}" rel="noopener" target="_blank">${esc(a.enlaceTexto || 'Ver más')}</a>${a.videoCredito ? ` · <small>${esc(a.videoCredito)}</small>` : ''}</p>` : ''}
+${fuentes.length ? `<h2 style="font:400 1.4rem/1.2 var(--f-tit);margin:2.2rem 0 .8rem">Fuentes</h2>\n<ol style="font-size:.95rem">${fuentes.map((x) => `<li>${esc(x.texto || x.url)}${x.url ? ` <a href="${esc(x.url)}" rel="noopener nofollow" target="_blank">Ver fuente</a>` : ''}</li>`).join('')}</ol>` : ''}
+</article>
+<div class="estrecho sobre"><p>${SOBRE}</p></div>
+<section class="unete estrecho"><div><h2>¿Quieres ser parte de esto?</h2><p>Hacemos este trabajo con voluntarios como tú.</p></div><a class="btn" href="/#unete">Súmate al club</a></section>
+<section class="mas"><div class="wrap"><h2>Más del blog</h2><div class="mas__rej">
+${lista.filter((x) => x !== a).slice(0, 3).map((o) => { const fo = archivoDeFoto(o.imagen); return `<a class="mini" href="/blog/${o.id || slug(o.titulo)}.html">${fo ? `<div class="mini__img"><img src="/${fo.replace(/^\//, '')}" alt="" loading="lazy"></div>` : ''}<div class="mini__c">${o.fecha ? `<small>${esc(fechaLarga(o.fecha))}</small>` : ''}<h3>${esc(o.titulo)}</h3></div></a>`; }).join('\n')}
+</div><div class="mas__todo"><a class="btn" href="/articulos.html">Ver todo el blog</a><a class="btn btn--l" href="/terreno/">Trabajo en terreno</a></div></div></section>
+</main>
+` + pie;
+    fs.writeFileSync(path.join(dirB, `${id}.html`), h);
+    hechos.add(`${id}.html`);
+  });
+  fs.readdirSync(dirB).filter((f) => f.endsWith('.html') && !hechos.has(f)).forEach((f) => fs.unlinkSync(path.join(dirB, f)));
+  /* en el sitemap y en la portada, la dirección real del artículo es /blog/<id>.html */
+  let m = leer('sitemap.xml').replace(/https:\/\/clta\.cl\/articulo\.html\?id=([^<]+)/g, (_, id) => `${SITIO}/blog/${decodeURIComponent(id)}.html`);
+  fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), m);
+  let ix = leer('index.html').replace(/href="\/articulo\.html\?id=([^"]+)"/g, (_, id) => `href="/blog/${decodeURIComponent(id)}.html"`);
+  fs.writeFileSync(path.join(RAIZ, 'index.html'), ix);
+  console.log(`Páginas del blog: ${hechos.size}.`);
+}
+
+/* ───────── preguntas frecuentes en formato de Google (FAQPage) dentro de index.html ───────── */
+{
+  const faq = (D.faq || []).filter((q) => q && plano(q.pregunta) && plano(q.respuesta));
+  let ix = leer('index.html').replace(/\s*<script type="application\/ld\+json" id="faq-ld">[\s\S]*?<\/script>/, '');
+  if (faq.length) {
+    const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: plano(q.pregunta), acceptedAnswer: { '@type': 'Answer', text: plano(q.respuesta) } })) };
+    ix = ix.replace('<meta property="og:type"', `<script type="application/ld+json" id="faq-ld">${JSON.stringify(ld)}</script>\n<meta property="og:type"`);
+    const bloque = `<h2>Preguntas frecuentes</h2>\n${faq.map((q) => `<h3>${esc(q.pregunta)}</h3>\n<p>${esc(q.respuesta)}</p>`).join('\n')}\n<h2>Contacto</h2>`;
+    ix = ix.replace(/(<!-- portada-estatica:inicio -->[\s\S]*?)<h2>Contacto<\/h2>/, (_, antes) => antes + bloque);
+  }
+  fs.writeFileSync(path.join(RAIZ, 'index.html'), ix);
+  console.log(`Preguntas frecuentes: ${faq.length}.`);
+}

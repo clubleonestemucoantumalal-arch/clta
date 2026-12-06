@@ -312,13 +312,21 @@
   }
 
   function fuenteImagenes() {
-    if (!enBorrador) return bajarJson(ARCHIVO_IMG);
+    if (!enBorrador) {
+      /* índice liviano de archivos; imagenes.json (pesado) solo si falta alguna foto usada */
+      return Promise.all([promesaContenido, bajarJson('data/imagenes-archivos.json')]).then(([d, m]) => {
+        m = m || {};
+        const falta = (JSON.stringify(d || {}).match(/"img:[^"]+"/g) || []).some((x) => !m[x.slice(5, -1)]);
+        return falta ? bajarJson(ARCHIVO_IMG).then((t) => Object.assign({}, t || {}, m)) : m;
+      });
+    }
     return cargarScript('assets/js/almacen.js?v=1')
       .then(() => (window.ALMACEN ? window.ALMACEN.leer('imagenes') : null))
       .then((m) => m || bajarJson(ARCHIVO_IMG))
       .catch(() => bajarJson(ARCHIVO_IMG));
   }
 
+  const promesaContenido = fuenteContenido();
   // Las fotos se piden en paralelo, pero no bloquean: pueden pesar bastante.
   const promesaImagenes = fuenteImagenes();
 
@@ -326,7 +334,7 @@
      también puede mostrar fotos subidas desde el panel). */
   window.IMAGENES_CLUB = promesaImagenes;
 
-  fuenteContenido()
+  promesaContenido
     .then((D) => {
       if (D && typeof D === 'object') {
         try {

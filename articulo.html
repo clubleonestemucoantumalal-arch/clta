@@ -167,6 +167,8 @@
       var a = el('a', 'btn', 'Ver el blog'); a.href = 'articulos.html'; n.appendChild(a); main.appendChild(n); return;
     }
     var p = lista[i];
+    /* la versión que lee Google es la página fija /blog/<id>.html */
+    var canon = document.createElement('link'); canon.rel = 'canonical'; canon.href = 'https://clta.cl/blog/' + encodeURIComponent(idDe(p)) + '.html'; document.head.appendChild(canon);
     var titulo = plano(p.titulo);
     document.title = titulo + ' | Club de Leones Temuco Antumalal';
     var parrafos = String(p.cuerpo || p.texto || '').split(/\n\s*\n/).map(function (s) { return plano(s).trim(); }).filter(Boolean);

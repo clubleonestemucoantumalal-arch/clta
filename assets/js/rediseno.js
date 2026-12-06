@@ -727,7 +727,8 @@
     const tareas = [
       cargarDatos(),
       (document.fonts && document.fonts.load ? Promise.all([document.fonts.load('400 200px "Instrument Serif"'), document.fonts.load('italic 400 40px "Instrument Serif"'), document.fonts.load('600 16px "Instrument Sans"')]).catch(() => 0) : Promise.resolve()),
-      window.LeonesGL && !window.__MINIMAL ? window.LeonesGL.init(glCanvas).catch(() => false) : Promise.resolve(false)
+      /* la escena 3D no retiene la página más de 3 s: con conexión lenta, se muestra sin ella */
+      window.LeonesGL && !window.__MINIMAL ? Promise.race([window.LeonesGL.init(glCanvas).catch(() => false), new Promise((r) => setTimeout(r, 3000, false))]) : Promise.resolve(false)
     ];
     const limite = new Promise((r) => setTimeout(r, 9000, 'tiempo'));
     const [datos, , glOk] = await Promise.race([Promise.all(tareas), limite.then(() => Promise.all(tareas.map((t) => Promise.race([t, Promise.resolve(null)]))))]);
