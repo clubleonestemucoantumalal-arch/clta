@@ -64,7 +64,12 @@
     D = D || (await bajar('data/contenido.json')) || window.RESPALDO || {};
     const [noti, imgs, dist, propias] = await Promise.all([
       bajar((D.noticias && D.noticias.archivoLocal) || 'data/noticias.json').then((r) => r || window.RESPALDO_NOTICIAS),
-      bajar('data/imagenes.json'),
+      bajar('data/imagenes-archivos.json').then(async (m) => {
+        /* fotos del panel: índice liviano de archivos; imagenes.json (pesado) solo si falta alguna */
+        m = m || {};
+        const falta = (JSON.stringify(D).match(/"img:[^"]+"/g) || []).some((x) => !m[x.slice(5, -1)]);
+        return falta ? Object.assign({}, (await bajar('data/imagenes.json')) || {}, m) : m;
+      }),
       bajar('data/agenda-distrito.json').then((r) => r || window.RESPALDO_AGENDA),
       bajar('data/noticias-propias.json').then((r) => r || window.RESPALDO_NOTICIAS_PROPIAS)
     ]);

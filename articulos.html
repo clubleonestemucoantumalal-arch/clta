@@ -151,7 +151,11 @@
   var bajar = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
   function fechaLarga(f) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(f || ''); return m ? (+m[3]) + ' de ' + MESES[+m[2] - 1] + ' de ' + m[1] : ''; }
 
-  Promise.all([bajar('data/contenido.json'), bajar('data/imagenes.json')]).then(function (r) {
+  Promise.all([bajar('data/contenido.json'), bajar('data/imagenes-archivos.json')]).then(function (r) {
+    /* fotos del panel: primero el índice liviano de archivos; imagenes.json (pesado) solo si falta alguna */
+    var m = r[1] || {}, falta = (JSON.stringify(r[0] || {}).match(/"img:[^"]+"/g) || []).some(function (s) { return !m[s.slice(5, -1)]; });
+    return falta ? bajar('data/imagenes.json').then(function (t) { return [r[0], Object.assign({}, t || {}, m)]; }) : [r[0], m];
+  }).then(function (r) {
     var D = r[0] || window.RESPALDO || {}, IMGS = r[1] || {};
     var foto = function (ref) { ref = String(ref || ''); if (ref.indexOf('img:') === 0) return IMGS[ref.slice(4)] || ''; return ref; };
     var S = (D.textos && D.textos.articulosSec) || {};

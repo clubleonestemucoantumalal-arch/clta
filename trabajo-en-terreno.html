@@ -6,7 +6,6 @@
 <title>Trabajo en terreno | Club de Leones Temuco Antumalal</title>
 <link rel="canonical" href="https://clta.cl/terreno/">
 <meta name="description" content="Todo el trabajo en terreno del Club de Leones Temuco Antumalal, mes a mes: operativos, ayudas, visitas y apoyo a la comunidad.">
-<link rel="canonical" href="https://clta.cl/trabajo-en-terreno.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Club de Leones Temuco Antumalal">
 <meta property="og:locale" content="es_CL">
@@ -102,7 +101,11 @@
   function slug(s) { return plano(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
   function plano(s) { var d = document.createElement('div'); d.innerHTML = s == null ? '' : String(s); return d.textContent; }
 
-  Promise.all([bajar('data/contenido.json'), bajar('data/imagenes.json')]).then(function (r) {
+  Promise.all([bajar('data/contenido.json'), bajar('data/imagenes-archivos.json')]).then(function (r) {
+    /* fotos del panel: primero el índice liviano de archivos; imagenes.json (pesado) solo si falta alguna */
+    var m = r[1] || {}, falta = (JSON.stringify(r[0] || {}).match(/"img:[^"]+"/g) || []).some(function (s) { return !m[s.slice(5, -1)]; });
+    return falta ? bajar('data/imagenes.json').then(function (t) { return [r[0], Object.assign({}, t || {}, m)]; }) : [r[0], m];
+  }).then(function (r) {
     var D = r[0] || window.RESPALDO || {};
     var IMGS = r[1] || {};
     if (D.redes && D.redes.instagram) document.getElementById('verIg').href = D.redes.instagram;

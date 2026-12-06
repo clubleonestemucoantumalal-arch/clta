@@ -239,3 +239,53 @@ mapa = mapa.replace('</urlset>', bloque + '\n</urlset>');
 fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), mapa);
 
 console.log(`Páginas de terreno: ${proyectos.length} + índice. Sitemap actualizado.`);
+
+/* ───────── fotos del panel como archivos sueltos ─────────
+   imagenes.json pesa varios MB (fotos en base64). La portada y el blog leen este índice
+   pequeño (clave → archivo) y solo bajan imagenes.json si falta alguna foto nueva. */
+const mapaFotos = {};
+Object.keys(IMGS).filter((k) => !k.startsWith('_')).forEach((k) => { const rel = archivoDeFoto(`img:${k}`); if (rel) mapaFotos[k] = rel; });
+fs.writeFileSync(path.join(RAIZ, 'data/imagenes-archivos.json'), JSON.stringify(mapaFotos, null, 1) + '\n');
+
+/* ───────── artículos del blog en el sitemap ───────── */
+const articulos = (D.articulos || []).filter((a) => a && a.titulo && plano(a.cuerpo || a.texto));
+let mapa2 = leer('sitemap.xml');
+mapa2 = mapa2.replace(/\s*<url>\s*<loc>https:\/\/clta\.cl\/articulo\.html\?id=[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
+mapa2 = mapa2.replace(/\s*<!-- articulos:inicio -->[\s\S]*?<!-- articulos:fin -->/, '');
+const bloqueA = ['  <!-- articulos:inicio -->',
+  ...articulos.map((a) => `  <url>\n    <loc>${SITIO}/articulo.html?id=${encodeURIComponent(a.id || slug(a.titulo))}</loc>${/^\d{4}-\d{2}-\d{2}/.test(a.fecha || '') ? `\n    <lastmod>${a.fecha.slice(0, 10)}</lastmod>` : ''}\n    <priority>0.6</priority>\n  </url>`),
+  '  <!-- articulos:fin -->'].join('\n');
+mapa2 = mapa2.replace('  <!-- terrenos:inicio -->', bloqueA + '\n  <!-- terrenos:inicio -->');
+fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), mapa2);
+
+/* ───────── texto de la portada que Google puede leer sin JavaScript ─────────
+   Va dentro de <div id="app"> en index.html; al cargar, el diseño animado lo reemplaza. */
+{
+  const I = D.identidad || {}, C = D.contacto || {}, R = D.redes || {};
+  const anio = String(I.fundacion || '1983').slice(0, 4);
+  const ultimos = proyectos.slice(0, 8);
+  const art = articulos.slice().sort((a, b) => String(b.fecha || '').localeCompare(String(a.fecha || ''))).slice(0, 5);
+  const causas = (D.causas || []).map((c) => plano(c.titulo || c.nombre)).filter(Boolean);
+  let s = `<!-- portada-estatica:inicio -->
+<div class="estatica" style="max-width:860px;margin:0 auto;padding:7rem 1.25rem 3rem;color:#fff">
+<h1>Club de Leones Temuco Antumalal</h1>
+<p>${esc(I.lema || 'Nosotros Servimos')} · Club de Leones de Temuco, La Araucanía, fundado en ${anio}. ${esc(I.distrito || 'Distrito T-4')}.</p>
+<p>${esc(SOBRE)}</p>
+<h2>¿Qué es el Club de Leones?</h2>
+<p>Los clubes de Leones forman parte de Lions Clubs International, una red mundial de clubes de servicio fundada en 1917 por Melvin Jones. Cada club reúne a vecinas y vecinos que, como voluntarios, trabajan por su comunidad bajo el lema «Nosotros Servimos». En Temuco, nuestro club sirve desde ${anio}.</p>
+<h2>Voluntariado en Temuco</h2>
+<p>Si buscas hacer voluntariado en Temuco, puedes sumarte a nuestras campañas de salud, visión, diabetes, cáncer infantil y ayuda a familias, o colaborar con donaciones. Escríbenos y te contamos cómo participar.</p>
+${causas.length ? `<h2>Nuestras causas</h2>\n<ul>${causas.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>\n` : ''}<h2>Lo que hacemos en terreno</h2>
+<ul>
+${ultimos.map((p) => `<li><a href="/terreno/${p.__slug}.html">${esc(p.titulo)}</a>${p.fecha ? ` (${esc(fechaLarga(p.fecha))})` : ''}</li>`).join('\n')}
+</ul>
+<p><a href="/terreno/">Ver todo el trabajo en terreno</a></p>
+${art.length ? `<h2>Blog</h2>\n<ul>\n${art.map((a) => `<li><a href="/articulo.html?id=${encodeURIComponent(a.id || slug(a.titulo))}">${esc(a.titulo)}</a></li>`).join('\n')}\n</ul>\n` : ''}<h2>Contacto</h2>
+<p>Reuniones: ${esc(C.horario || '')}${C.direccion ? ` · ${esc(C.direccion)}` : ''}. Correo: <a href="mailto:${esc(C.email || 'info@clta.cl')}">${esc(C.email || 'info@clta.cl')}</a>${R.instagram ? ` · <a href="${esc(R.instagram)}">Instagram</a>` : ''}.</p>
+</div>
+<!-- portada-estatica:fin -->`;
+  let idx = leer('index.html');
+  idx = idx.replace(/<div id="app">[\s\S]*?<\/div><\/main>/, `<div id="app">\n${s}\n</div></main>`);
+  fs.writeFileSync(path.join(RAIZ, 'index.html'), idx);
+}
+console.log('Fotos sueltas, artículos en el sitemap y texto de portada listos.');
