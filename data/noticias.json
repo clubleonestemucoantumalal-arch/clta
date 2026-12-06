@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T03:42:12.307Z",
+  "generado": "2026-12-06T19:03:58.554Z",
   "total": 24,
   "fuentes": [
     {
@@ -37,15 +37,6 @@
       "fuente": "Araucanía Noticias Temuco",
       "tipo": "prensa",
       "imagen": "https://araucanianoticias.cl/wp-content/uploads/2026/12/club-de-leones-de-collipulli-prepara-important.jpg"
-    },
-    {
-      "titulo": "Estudiante valdiviana obtuvo el tercer lugar en el concurso Cartel de la Paz del Club de Leones",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb0JIRFVQanRlS3lwOWZIb3JQMXdQbjhFRzJkODc2d3lYOTFJZzdyNXBQM2F6Q0R1QndTdVh6dkhucjFlWGFLNDY5NHpjQ19QUEN2THo2MXVzbjZpUVkxS1Z6eE5ZWE1kbTExSnYwbWxKb1pwbGg0a1lwVm1uX040S3gtOFBBVUU1dlZ3eW03dkhiUWR3V1NsTEg2bi1yQUF1ZldpekEzMVBSM3JXalVBd2QzSEE4dHpheEhTc0JMd0p5RlNPV2txZ2ozYXpoV3BmY0xHYWNXR3hiX2Z4QnlTaXBMbzM0clBBT1dkWA?oc=5",
-      "fecha": "2026-12-04T17:50:00.000Z",
-      "fuente": "Diario de Valdivia",
-      "tipo": "prensa",
-      "imagen": "https://www.diariodevaldivia.cl/files/6b12fd7165d32_1200x719.webp"
     },
     {
       "titulo": "Staying Close During Recovery",
@@ -219,6 +210,15 @@
       "imagen": "https://www.ufro.cl/wp-content/uploads/2026/05/UFRO-Club-Leones.webp"
     },
     {
+      "titulo": "75 años del Leonismo en Uruguay /Una historia de servicio que trascendió fronteras.",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWFUb0ZpNUVPX0xiQll1aTNrNzlKbmRoSGNodEM2Z29EZnhiZlBLeW80ajZfWTM0TVVxVTZmRFFMWmxETVkyb1hoY2J4V08wa2Jpb3NybDdOZlhqZ0lZMkFCR3ZEZDlxUDdMXzVCU2pWYWEtdkZNbHZvY2l0WTlDQ3Z6bGtWMmNGQU1xMlNxUkhkRUFhMnRKRWtjcmxzVkdLZFFvdUF1dm5IN0JXWGVmeTN4alNBbTZMY0tRd1FNS3RsVmxzUVJGLXJB?oc=5",
+      "fecha": "2026-04-06T07:00:00.000Z",
+      "fuente": "laprensa.com.uy",
+      "tipo": "prensa",
+      "imagen": "https://laprensa.com.uy/images/articulos/2026/04/06/WhatsApp_Image_2026-04-03_at_1.42.13_PM.jpeg#joomlaImage://local-images/articulos/2026/04/06/WhatsApp_Image_2026-04-03_at_1.42.13_PM.jpeg?width=720&height=768"
+    },
+    {
       "titulo": "Conoce la labor de los Clubes de Leones y lo que trae la próxima convención nacional",
       "resumen": "",
       "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJ6OVN3YXlOTWtWc2JmZTFMbEcxbEZSRXdBejAySTBkRUFPLTQwNkxzeDBlNTFSUWRndFE1cVVvNXpvZWJ6UzdqYVc5M2ljaTVoOWlneDBGSnBiM3g1X05KY1NCbkJhbDNwLVNzTFVBbS1CT3FKckk1Tl9pLXZGYXZvVXVsbEs1Mm5Ram5FY2FzSlVLWjZrS1czWHNPT1FfbGE2NGtFV2ZSdndoSFB6cDFaUWtLSUJHWHJBV254bkxDSzhnTWpxYnRGLVROdmU1MnVRNFg5QQ?oc=5",
@@ -228,22 +228,22 @@
       "imagen": "https://media.canal9.cl/2025/05/CLUB-DE-LEONES-768x432.jpeg"
     },
     {
-      "titulo": "Ley declara el 24 de abril como el Día del Leonismo Chileno",
+      "titulo": "DÍA DEL LEONISMO CHILENO",
       "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzhrNllSYkFSTjk4SE5ERXVDT1ozazZoZkg3RTA5U0xSV0ozdmN1ekdTZVN2bXNWbzBNdU9kUnFjbnQ0U2FyeG9XVWVFYkZwWTB2eERUa1lQOWs0MHRVNkVKc2VVQ3lYa0JPSkZsekdxbTJONGdkM2x4LTFCVjdkVkJNaDJZelhFSlJ5Z3ozSjV3Mm9HbGZPMHdR?oc=5",
-      "fecha": "2022-07-04T17:31:59.000Z",
-      "fuente": "home.doe.cl",
-      "tipo": "prensa",
-      "imagen": "https://actualidadjuridica.doe.cl/wp-content/uploads/2022/07/shutterstock_1607267161.jpg"
-    },
-    {
-      "titulo": "Sede Puerto Montt: Centro Clínico y Comunitario de la UACh recibió a gobernador distrital del Leonismo",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTZITmpjY1FTME9XakZWN1ZTN2tfMkY1NkdNY0xjeXR0TE5IaDlKVEJ2UTNPZ0N2a3dRMDI2d3hUN2J3bzdJLXV4azBGcEpkUkhENTMyOHFxUzByeTZ5aHBaTlZrM0NJMGxNNkJTVU1TX2tIdy1PYVNlbWhuNW1oLVZyQUY3YVYzRGR0MHRVTW00azIteUNoOU5CQmNNaGREUEhmc3hremNHWVlaSlU5anI2eFVYV2QwOEk4RHhoTDdyTmM?oc=5",
-      "fecha": "2021-11-30T08:00:00.000Z",
-      "fuente": "Universidad Austral de Chile",
+      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rT3FRUnN0UkhmZWNzbEVQX0VOZ1pLbmFUeXVHa2ZxaEM1UWlpMEZGQWJfVFNmRU11SUk5akx0NS1nYU9OY0tKcGI0dFhJbmt4MURKYklCSFFsbGMtd0hfT1FycElzR0tjV0E4UHJn?oc=5",
+      "fecha": "2025-04-24T07:00:00.000Z",
+      "fuente": "Radio Viaducto Collipulli",
       "tipo": "prensa",
       "imagen": "assets/img/noticias-respaldo.jpg"
+    },
+    {
+      "titulo": "Club De Leones Internacional apoyó con insumos de primera necesidad a familias afectadas por recientes incendios en Pitrufquén",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVk9BQUdoUU16SG9McWNMRlR0X0JNb0RtTEhlV05CVHVjaDNfZ29oUjBSbmw5aUgtbHpUaHFuRlFQTi03ZGRiT0wxMXpYQVIwdXpzWXE4bVlTSXNiV1dWSElCMUxBdjJ3dWdkbTktYlhSc0xwNDBXZXI2UmRyMlktXzgtMU5yeHgxajdfYi1JSGI1SjZ2ekhwTk9yVWVMSnBqZGZvUF9ZS25CaXMxaGQ0VVp4WElxQ09zRkFXdFBHUzJHcHZuY0xpbVMycFR0aEJ6MURLOE1PekJBTkRHd2NKZ1pwVjZLSk1W0gHoAUFVX3lxTE5WT0FBR2hRTXpIb0xxY0xGVHRfQk1vRG1MSGVXTkJUdWNoM19nb2hSMFJubDlpSC1selRocW5GUVBOLTdkZGJPTDExelhBUjB1enNZcThtWVNJc2JXV1ZISUIxTEF2Mnd1Z2RtOS1iWFJzTHA0MFdlcjZSZHIyWS1fOC0xTnJ4eDFqN19iLUlIYjVKNnZ6SHBOT3JVZUxKcGpkZm9QX1lLbkJpczFoZDRVWnhYSXFDT3NGQVd0UEdTMkdwdm5jTGltUzJwVHRoQnoxREs4TU96QkFOREd3Y0pnWnBWNktKTVY?oc=5",
+      "fecha": "2025-03-28T07:00:00.000Z",
+      "fuente": "NDS - Noticias del Sur",
+      "tipo": "prensa",
+      "imagen": "https://noticiasdelsur.cl/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-28-at-6.01.15-PM.jpeg"
     }
   ]
 }
