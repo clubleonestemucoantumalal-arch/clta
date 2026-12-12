@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-11T04:11:28.190Z",
-  "total": 24,
+  "generado": "2026-12-12T03:58:24.697Z",
+  "total": 21,
   "fuentes": [
     {
       "nombre": "Distrito T4",
@@ -37,33 +37,6 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/12/Blick-von-der-Strase-aus-1-300x225.jpg"
-    },
-    {
-      "titulo": "¡La solidaridad no tiene fronteras ni distancias!",
-      "resumen": "Un recorrido por Puerto Natales, Punta Arenas, Porvenir y Puerto Williams busca movilizar a la comunidad regional para apoyar la 39ª Edición de las Jornadas por la Rehabilitación en Magallanes.",
-      "enlace": "https://leonest4.cl/noticias/la-solidaridad-no-tiene-fronteras-ni-distancias",
-      "fecha": "2026-11-18T12:00:00.000Z",
-      "fuente": "Distrito T4",
-      "tipo": "oficial",
-      "imagen": "https://leonest4.cl/uploads/publicaciones/la-solidaridad-no-tiene-fronteras-ni-distancias-20261118160726-a438a9.webp"
-    },
-    {
-      "titulo": "Solidaridad sin fronteras: Clubes de Leones de Argentina, Chile y Mercedes se unen para ayudar a la Escuela Nº 104",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RGFZSjVwQWVPaVl2Nm1mR1FDMWQyeTZCZklWVHg4RGN3eXA4MFg3SklucHJ0eldsY25wSnVoY1J1c01wV2dYX21PZ0tVcEpqZDlic1FTcXZHdw?oc=5",
-      "fecha": "2026-11-11T08:00:00.000Z",
-      "fuente": "AGESOR",
-      "tipo": "prensa",
-      "imagen": "assets/img/noticias-respaldo.jpg"
-    },
-    {
-      "titulo": "Nancy Echeverría Silva: una vida de compromiso con el Leonismo",
-      "resumen": "El Distrito T-4 recuerda con cariño y gratitud a quien dedicó parte importante de su vida al servicio leonístico, dejando un valioso legado en el Club de Leones Valdivia Isla Teja.",
-      "enlace": "https://leonest4.cl/noticias/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonismo",
-      "fecha": "2026-11-08T12:00:00.000Z",
-      "fuente": "Distrito T4",
-      "tipo": "oficial",
-      "imagen": "https://leonest4.cl/uploads/publicaciones/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonism-20261108111217-06edc2.webp"
     },
     {
       "titulo": "Learning to Live with Diabetes",
@@ -111,13 +84,13 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/10/WhatsApp-Image-2026-04-28-at-10.13.47-AM-169x300.jpeg"
     },
     {
-      "titulo": "Con profundo pesar despedimos al león César Sánchez Neira",
-      "resumen": "Hoy despedimos a quien dejó una huella imborrable entre quienes tuvieron la dicha de conocerlo. Su recuerdo, sus enseñanzas y el cariño compartido permanecerán siempre en nuestros corazones.",
-      "enlace": "https://leonest4.cl/noticias/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira",
-      "fecha": "2026-09-26T12:00:00.000Z",
-      "fuente": "Distrito T4",
-      "tipo": "oficial",
-      "imagen": "https://leonest4.cl/uploads/publicaciones/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira-20260926182519-1e7cac.webp"
+      "titulo": "Club de Leones Punta Arenas donó 30 frazadas para usuarios de la Unidad de Emergencia del Hospital Clínico de Magallanes.",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlR5aVNPXzM4Sjhmd3dmbWJvbWprWllTeGlIZS0xMXhEVHh2Z0dvSXZ2Z3dpdXh2T1hvaThnRlZDcUE4NTd3NWFxSzRCWnhCOG1yaEZ4cENxeGRHVS0yRk93Nmd5ZzNZcmluMDhaUkpsVWdpYWJXRkItSjFuVXR2R1RUcWw5SGhmeUZ6QVJSQ0FnZ1VHamEwOVk4Q1I2WW55OVNXLXRjQnZIdnQ2QXU2eE5jWmMzNGlCUlZwZVRaNFhPc3RyLURCVTRhZW5XZS1xMXgtdDVNZjNaeHJfZEY2cW9YWXpqWFJLUXZwamd1TXJOQQ?oc=5",
+      "fecha": "2026-10-10T07:00:00.000Z",
+      "fuente": "OvejeroNoticias",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
       "titulo": "LCIF’s Rapid Response to Ebola",
@@ -136,15 +109,6 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/09/Screenshot-2026-08-27-083031-247x300.jpg"
-    },
-    {
-      "titulo": "ANEF Magallanes renueva compromiso con el Club de Leones Cruz del Sur y fortalece su labor solidaria",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSFJPQVFCb1FoXzRVSVUzSm1adkxSUGt1angtdHoxY3FJMHF1RVJJMjdQOWMxYlU0UDVNTVVfNEJrTmIwZ3pIZG9jbk1FQVZvNUNMLWhtRmdaczZyeFdlRHVkUVUtLTZ5ZmZMdVlOTFB1d3FxbEJXUFBwTG9ELWxBUHVuOG5GS3h1QUpOWUtXQWcxWk93V05lZ2hhT0h3UVZIYTg1Z1FSR093RTNXTEpFU01wbTN3ZFlo?oc=5",
-      "fecha": "2026-08-13T17:19:24.000Z",
-      "fuente": "anef chile",
-      "tipo": "prensa",
-      "imagen": "https://anef.cl/wp-content/uploads/2026/08/12.jpeg"
     },
     {
       "titulo": "We are Rooted in Service",
@@ -199,6 +163,15 @@
       "fuente": "Universidad de La Frontera",
       "tipo": "prensa",
       "imagen": "https://www.ufro.cl/wp-content/uploads/2026/05/UFRO-Club-Leones.webp"
+    },
+    {
+      "titulo": "Conoce la labor de los Clubes de Leones y lo que trae la próxima convención nacional",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJ6OVN3YXlOTWtWc2JmZTFMbEcxbEZSRXdBejAySTBkRUFPLTQwNkxzeDBlNTFSUWRndFE1cVVvNXpvZWJ6UzdqYVc5M2ljaTVoOWlneDBGSnBiM3g1X05KY1NCbkJhbDNwLVNzTFVBbS1CT3FKckk1Tl9pLXZGYXZvVXVsbEs1Mm5Ram5FY2FzSlVLWjZrS1czWHNPT1FfbGE2NGtFV2ZSdndoSFB6cDFaUWtLSUJHWHJBV254bkxDSzhnTWpxYnRGLVROdmU1MnVRNFg5QQ?oc=5",
+      "fecha": "2025-05-09T07:00:00.000Z",
+      "fuente": "Canal 9 Bío Bío Televisión",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
       "titulo": "DÍA DEL LEONISMO CHILENO",
