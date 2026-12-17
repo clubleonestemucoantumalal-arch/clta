@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T20:10:04.440Z",
-  "total": 23,
+  "generado": "2026-12-17T03:02:54.339Z",
+  "total": 24,
   "fuentes": [
     {
       "nombre": "Distrito T4",
@@ -30,8 +30,8 @@
   ],
   "noticias": [
     {
-      "titulo": "Staying Close During Recovery",
-      "resumen": "Clemens Hospital in Münster, Germany, treats children recovering from severe neurological conditions. Some families travel hundreds of kilometers to reach the hospital’s specialized rehabilitation unit, knowing a parent’s familiar",
+      "titulo": "Mantenerse cerca durante la recuperación",
+      "resumen": "El Hospital Clemens de Münster, Alemania, trata a niños que se recuperan de enfermedades neurológicas graves. Algunas familias viajan cientos de kilómetros para llegar a la unidad de rehabilitación especializada del hospital; cono",
       "enlace": "https://lionmagazine.org/articles/staying-close-during-recovery/",
       "fecha": "2026-12-04T14:00:34.000Z",
       "fuente": "LION Magazine",
@@ -48,6 +48,15 @@
       "imagen": "https://leonest4.cl/uploads/publicaciones/la-solidaridad-no-tiene-fronteras-ni-distancias-20261118160726-a438a9.webp"
     },
     {
+      "titulo": "Solidaridad sin fronteras: Clubes de Leones de Argentina, Chile y Mercedes se unen para ayudar a la Escuela Nº 104",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RGFZSjVwQWVPaVl2Nm1mR1FDMWQyeTZCZklWVHg4RGN3eXA4MFg3SklucHJ0eldsY25wSnVoY1J1c01wV2dYX21PZ0tVcEpqZDlic1FTcXZHdw?oc=5",
+      "fecha": "2026-11-11T08:00:00.000Z",
+      "fuente": "AGESOR",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
+    },
+    {
       "titulo": "Nancy Echeverría Silva: una vida de compromiso con el Leonismo",
       "resumen": "El Distrito T-4 recuerda con cariño y gratitud a quien dedicó parte importante de su vida al servicio leonístico, dejando un valioso legado en el Club de Leones Valdivia Isla Teja.",
       "enlace": "https://leonest4.cl/noticias/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonismo",
@@ -57,22 +66,13 @@
       "imagen": "https://leonest4.cl/uploads/publicaciones/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonism-20261108111217-06edc2.webp"
     },
     {
-      "titulo": "Learning to Live with Diabetes",
-      "resumen": "Life with type 1 diabetes (T1D) can be very difficult for children. The level of responsibility required for managing the disease, including constant blood sugar monitoring, can be extremely overwhelming for people so young. The D",
+      "titulo": "Aprender a vivir con diabetes",
+      "resumen": "La vida con diabetes tipo 1 (DT1) puede ser muy difícil para los niños. El nivel de responsabilidad requerido para controlar la enfermedad, incluido el control constante del azúcar en sangre, puede resultar extremadamente abrumado",
       "enlace": "https://lionmagazine.org/articles/learning-to-live-with-diabetes/",
       "fecha": "2026-11-06T14:00:38.000Z",
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/11/panamadiabetes1-300x200.jpg"
-    },
-    {
-      "titulo": "CARTEL DE LA PAZ, UN CONCURSO INSIGNIA PARA LOS CLUBES DE LEONES",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fOTZiYnJWT3MxTDlWVGZibDBpN1J1RGFOTWdRVFY5MWlkLTZ5ZGQwTE5CUldmdmxGTzhKSEF5azRJMmZFcV9fZUppWDhQUnpYY2RLN0Z6djlQWFBudXFSSVdvWHFRai1yaVJMX2xlOVhuR1NPSnpjSw?oc=5",
-      "fecha": "2026-11-03T08:00:00.000Z",
-      "fuente": "Radio Polar",
-      "tipo": "prensa",
-      "imagen": "https://media.cms-mspress.com/tenant/658d9f90f0909def6c18fa2c/mediaLibrary/photo/91d66238-9d09-4b81-be6a-cc58055ebdb2-extra-large-standard-q100.jpeg"
     },
     {
       "titulo": "Pianista Roberto Bravo ofrecerá concierto en apoyo a la obra social del Club de Leones Temuco Antumalal",
@@ -93,13 +93,22 @@
       "imagen": "https://us-mia-1.linodeobjects.com/lavozdepucon/2026/10/ggOY42eK-roberto_bravo-986x600.png"
     },
     {
-      "titulo": "Expanding Vision Care Across India with US$1.8 Million in LCIF Grant Funding",
-      "resumen": "A person’s sight affects almost every aspect of their life. Yet for many people across India, quality eye care remains difficult to access, especially in communities outside major cities. For instance, even though cataracts are tr",
+      "titulo": "Ampliar la atención de la vista en toda la India con una subvención de LCIF de 1,8 millones de dólares",
+      "resumen": "La vista de una persona afecta a casi todos los aspectos de su vida. Sin embargo, para muchas personas en toda la India, la atención oftalmológica de calidad sigue siendo de difícil acceso, especialmente en comunidades fuera de la",
       "enlace": "https://lionmagazine.org/articles/expanding-vision-care-across-india-with-us1-8-million-in-lcif-grant-funding/",
       "fecha": "2026-10-16T13:00:48.000Z",
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/10/WhatsApp-Image-2026-04-28-at-10.13.47-AM-169x300.jpeg"
+    },
+    {
+      "titulo": "Club de Leones Punta Arenas donó 30 frazadas para usuarios de la Unidad de Emergencia del Hospital Clínico de Magallanes.",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlR5aVNPXzM4Sjhmd3dmbWJvbWprWllTeGlIZS0xMXhEVHh2Z0dvSXZ2Z3dpdXh2T1hvaThnRlZDcUE4NTd3NWFxSzRCWnhCOG1yaEZ4cENxeGRHVS0yRk93Nmd5ZzNZcmluMDhaUkpsVWdpYWJXRkItSjFuVXR2R1RUcWw5SGhmeUZ6QVJSQ0FnZ1VHamEwOVk4Q1I2WW55OVNXLXRjQnZIdnQ2QXU2eE5jWmMzNGlCUlZwZVRaNFhPc3RyLURCVTRhZW5XZS1xMXgtdDVNZjNaeHJfZEY2cW9YWXpqWFJLUXZwamd1TXJOQQ?oc=5",
+      "fecha": "2026-10-10T07:00:00.000Z",
+      "fuente": "OvejeroNoticias",
+      "tipo": "prensa",
+      "imagen": "https://www.ovejeronoticias.cl/wp-content/uploads/2026/10/donacionfrazadas.jpg"
     },
     {
       "titulo": "Donación en Osorno: Club de Leones Pilmaiquén apoya a Comedor Solidario",
@@ -120,8 +129,8 @@
       "imagen": "https://leonest4.cl/uploads/publicaciones/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira-20260926182519-1e7cac.webp"
     },
     {
-      "titulo": "LCIF’s Rapid Response to Ebola",
-      "resumen": "The Democratic Republic of the Congo (DRC) is facing the fastest-growing Ebola outbreak ever recorded. As of July 28, thousands of cases have been confirmed, including over 1,500 deaths. The outbreak is caused by the rare Bundibug",
+      "titulo": "La rápida respuesta de LCIF al ébola",
+      "resumen": "La República Democrática del Congo (RDC) se enfrenta al brote de ébola de más rápido crecimiento jamás registrado. Hasta el 28 de julio, se han confirmado miles de casos, incluidas más de 1.500 muertes. El brote es causado por la ",
       "enlace": "https://lionmagazine.org/articles/lcifs-rapid-response-to-ebola/",
       "fecha": "2026-09-18T14:00:25.000Z",
       "fuente": "LION Magazine",
@@ -129,8 +138,8 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/09/5B7A1170-1-300x200.jpg"
     },
     {
-      "titulo": "Lions Create a Safer Space for Children Battling Cancer",
-      "resumen": "The Immuno-Hematology and Stem Cell Transplantation Department at the National Bone Marrow Transplantation Center (CNGMO) in Tunis is one of the leading cancer facilities in North Africa. Each year, the center provides 6,000 consu",
+      "titulo": "Los Leones crean un espacio más seguro para los niños que luchan contra el cáncer",
+      "resumen": "El Departamento de Inmunohematología y Trasplante de Células Madre del Centro Nacional de Trasplante de Médula Ósea (CNGMO) en Túnez es una de las principales instalaciones oncológicas del norte de África. Cada año, el centro brin",
       "enlace": "https://lionmagazine.org/articles/lions-create-a-safer-space-for-children-battling-cancer/",
       "fecha": "2026-09-16T14:00:04.000Z",
       "fuente": "LION Magazine",
@@ -138,8 +147,8 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/09/Screenshot-2026-08-27-083031-247x300.jpg"
     },
     {
-      "titulo": "We are Rooted in Service",
-      "resumen": "Dear Lion, Service is the foundation of our organization and at the heart of who we are as Lions. Every day, in communities around the world, we bring kindness, compassion and support to those who need it most. Our shared commitme",
+      "titulo": "Estamos arraigados en el servicio",
+      "resumen": "Querido León, El servicio es la base de nuestra organización y el corazón de quiénes somos como Leones. Todos los días, en comunidades de todo el mundo, brindamos bondad, compasión y apoyo a quienes más lo necesitan. Nuestro compr",
       "enlace": "https://lionmagazine.org/articles/we-are-rooted-in-service/",
       "fecha": "2026-08-12T12:36:34.000Z",
       "fuente": "LION Magazine",
