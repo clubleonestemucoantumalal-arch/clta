@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-19T01:55:04.575Z",
-  "total": 23,
+  "generado": "2026-12-20T01:42:15.305Z",
+  "total": 24,
   "fuentes": [
     {
       "nombre": "Distrito T4",
@@ -102,15 +102,6 @@
       "imagen": "https://www.ovejeronoticias.cl/wp-content/uploads/2026/10/donacionfrazadas.jpg"
     },
     {
-      "titulo": "Donación en Osorno: Club de Leones Pilmaiquén apoya a Comedor Solidario",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SQnNDNlB5OW43eEZMSkM1OEF0am9aQ3BVeEJDY2NvS2JGQ0MxOEV2djQ4UUdPdlB3czhQSmh0M19uaVhKaXdWanExU19FVnlhZTYtbG1GUEhzUkFUaWNXNWcwbXNRNS1vOE5EZzVDYm1jZWFraUxyQ1BR?oc=5",
-      "fecha": "2026-10-05T07:00:00.000Z",
-      "fuente": "Paislobo Prensa",
-      "tipo": "prensa",
-      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLsgdtXAVDgp3m7G9BoG_HORA9sNRy7mUlsYoAuFpiyAtdqB68bzeK5ava9FlkIabIbyZ9gvITdkURP6NToTPEWRtTxa6tMVd6zi6nHcOKE7GhkVTT3YLFc_T4iKZf_WAAVwOObNFUrfpJmfX9arixI9UD3sSCE9OJEDswwTy_JhLtinROKhmSz0SMi_0/s1600/PL_Prensa_01.jpg"
-    },
-    {
       "titulo": "Con profundo pesar despedimos al león César Sánchez Neira",
       "resumen": "Hoy despedimos a quien dejó una huella imborrable entre quienes tuvieron la dicha de conocerlo. Su recuerdo, sus enseñanzas y el cariño compartido permanecerán siempre en nuestros corazones.",
       "enlace": "https://leonest4.cl/noticias/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira",
@@ -165,6 +156,15 @@
       "imagen": "https://araucanianoticias.cl/wp-content/uploads/2026/07/luchin-3-thumb.jpg"
     },
     {
+      "titulo": "En una emotiva ceremonia de Transmisión de Mando, el Club de Leones Puerto Varas Los Colonos dio término al período leonístico 2025–2026, ocasión en la que la León Verónica Carvajal entregó la Presidencia destacando un año de intenso trabajo y ser",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yakgwRTJIQkFsazJ6bXJwT2JaZVNWcmpGNDdZeDdEdzZRT2ViZVA5RjJTZ24tQkVIN29TTjNpZEpqVDd5MVh6VWFpQzlTbkZqRmc?oc=5",
+      "fecha": "2026-07-04T07:00:00.000Z",
+      "fuente": "Instagram",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
+    },
+    {
       "titulo": "Subsecretario de Redes Asistenciales Julio Montt y director nacional de FONASA visitaron los Centros de Rehabilitación Club de Leones Cruz del Sur",
       "resumen": "",
       "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDBXNFJvaTgyZDNLODVFcjBKMlJTTkl1eUswWFlIN1k5ZjJBYU1GVndGLU5haXRhd05vZzFMUUdDZ3Q2MVlMZVBIclN1VXcyRzk0Z0pJQU5HbVF4d3dZc284aEQyRTJoSVFHZFF4Q25XbF9Hb29pVE5jSlY5cFdUYTlZR3VHVFJOV25yaHItQjg3a0tZWFNveVFrTkR1VHA5SVR1YjhVMkN0WWk4RjVFUENnWU5QSDV3ei0zUFJ1ODllYnAzRTVjNFZVaWwzR01ROUsyaWdhbWdac25yTm9hSno3Zm5TdzBsenZGanNYQ1lKQzhOVjkwZklDS19Udw?oc=5",
@@ -172,6 +172,15 @@
       "fuente": "Ministerio de Salud de Chile",
       "tipo": "prensa",
       "imagen": "https://www.minsal.cl/wp-content/uploads/2026/07/8Q7A6144-scaled.jpg"
+    },
+    {
+      "titulo": "SE CUMPLEN 109 AÑOS DESDE LA FUNDACION DE LIONS INTERNATIONAL",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFQydERzN3RiVjdTVFFyeTlNdFVndzVHby1najZ0aEVWVVpLTlI3UFhBdjUwd3pacmtwNEczWWJqeWk5TkVUdW4wUFlCSGdycHd5LXEwMzd0NU9oTWRqT2EwbWNManFwWnVqS3BXTzBGaFlXdUNGV2g4ejJRMG5fNDQtQTRSa2w5TXpMeHBCUV9VM2ZtNkw4WEF6dVNIVm8?oc=5",
+      "fecha": "2026-06-07T07:00:00.000Z",
+      "fuente": "Radio Viaducto Collipulli",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
       "titulo": "El mejor Regalo para mamá: Leones presentan a Roberto Bravo en el Municipal",
