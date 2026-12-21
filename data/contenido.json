@@ -290,6 +290,25 @@
   ],
   "proyectos": [
     {
+      "idLions": "SA-10726732",
+      "tag": "Vida de club",
+      "titulo": "Visita de la gobernadora, homenaje a las damas y nuevos juramentos",
+      "texto": "La gobernadora del Distrito T-4, León Claudia Brûlé, nos visitó en una reunión plenaria en la que juramentamos a dos nuevas socias, homenajeamos a las damas de nuestro comité y reconocimos la trayectoria de cuatro leones.",
+      "imagen": "assets/img/proyectos/visita-gobernadora-2026-1.jpg",
+      "foto2": "assets/img/proyectos/visita-gobernadora-2026-2.jpg",
+      "foto3": "assets/img/proyectos/visita-gobernadora-2026-3.jpg",
+      "foto4": "assets/img/proyectos/visita-gobernadora-2026-4.jpg",
+      "foto5": "assets/img/proyectos/visita-gobernadora-2026-5.jpg",
+      "foto6": "assets/img/proyectos/visita-gobernadora-2026-6.jpg",
+      "enlace": "#contacto",
+      "ancho": false,
+      "fecha": "2026-12-11",
+      "id": "visita-de-la-gobernadora-homenaje-a-las-damas-y-nuevos-juramentos",
+      "lugar": "Avenida Martín Lutero, Temuco",
+      "personas": "40",
+      "cuerpo": "El viernes 11 de diciembre recibimos la visita oficial de la gobernadora del Distrito T-4, León Claudia Brûlé, en una reunión plenaria dirigida por nuestro presidente, Héctor Jara. La gobernadora compartió con nosotros su mensaje y también el del presidente internacional.\n\nUno de los momentos centrales fue el juramento de Sofía Molina y Rebeca Inaipail, integrantes de la filial «Huellas de León», que se suman formalmente a nuestro compromiso de servicio. Además, entregamos reconocimientos a cuatro leones por sus años en la institución.\n\nLa noche fue también de gratitud: rendimos homenaje a las damas de nuestro comité, que recibieron flores como reconocimiento a su aporte. Cerramos la jornada con las fotografías de grupo y el ánimo renovado para seguir sirviendo a Temuco."
+    },
+    {
       "idLions": "SA-10642058",
       "tag": "Salud · Diabetes",
       "titulo": "Diabetes: pesquisa y educación en el parque Isla Cautín",

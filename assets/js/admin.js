@@ -1272,6 +1272,8 @@
             { tipo: 'imagen', ruta: 'foto2', etiqueta: 'Foto extra 1 (opcional)', clave: 'terreno', ancho: 1200, pordefecto: '' },
             { tipo: 'imagen', ruta: 'foto3', etiqueta: 'Foto extra 2 (opcional)', clave: 'terreno', ancho: 1200, pordefecto: '' },
             { tipo: 'imagen', ruta: 'foto4', etiqueta: 'Foto extra 3 (opcional)', clave: 'terreno', ancho: 1200, pordefecto: '' },
+            { tipo: 'imagen', ruta: 'foto5', etiqueta: 'Foto extra 4 (opcional)', clave: 'terreno', ancho: 1200, pordefecto: '' },
+            { tipo: 'imagen', ruta: 'foto6', etiqueta: 'Foto extra 5 (opcional)', clave: 'terreno', ancho: 1200, pordefecto: '' },
             { tipo: 'texto', ruta: 'enlace', etiqueta: 'Enlace distinto (opcional)',
               ayuda: 'Normalmente déjalo <b>vacío</b>: así la tarjeta abre la historia completa. Solo si quieres que lleve a otra página, pega la dirección completa.' },
             { tipo: 'switch', ruta: 'ancho', etiqueta: 'Ocupar el doble de ancho' }

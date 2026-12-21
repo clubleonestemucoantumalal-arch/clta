@@ -121,7 +121,7 @@ const pie = `<footer><div class="wrap"><span>${CLUB} · Distrito T-4 · Nosotros
 function paginaProyecto(p, i) {
   const titulo = plano(p.titulo);
   const url = `${SITIO}/terreno/${p.__slug}.html`;
-  const fotos = [p.imagen, p.foto2, p.foto3, p.foto4].map(archivoDeFoto).filter(Boolean);
+  const fotos = [p.imagen, p.foto2, p.foto3, p.foto4, p.foto5, p.foto6].map(archivoDeFoto).filter(Boolean);
   const resumen = plano(p.texto) || corta(p.cuerpo, 150);
   const descripcion = corta(`${resumen} ${CLUB}, Temuco.`, 158);
   const tituloPag = `${titulo} | ${titulo.length > 38 ? 'Leones Temuco Antumalal' : CLUB}`;
