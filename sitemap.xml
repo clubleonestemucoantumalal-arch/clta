@@ -256,4 +256,21 @@
     <priority>0.6</priority>
   </url>
   <!-- terrenos:fin -->
+  <!-- guias:inicio -->
+  <url>
+    <loc>https://clta.cl/guias/que-es-el-club-de-leones.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://clta.cl/guias/como-ayudar-en-temuco.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://clta.cl/guias/donar-sangre-en-temuco.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <!-- guias:fin -->
 </urlset>

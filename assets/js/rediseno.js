@@ -666,6 +666,7 @@
           <p>${limpiar((T.footer || {}).texto || '')}</p>
         </div>
         <div class="pie__redes">${redes}</div>
+        ${(window.GUIAS || []).length ? `<nav class="pie__guias" aria-labelledby="pieGuias"><h2 id="pieGuias">Guías para ayudar e informarte</h2><ul>${window.GUIAS.map(([u, t]) => `<li><a href="${esc(u)}">${esc(t)}<span aria-hidden="true">→</span></a></li>`).join('')}</ul></nav>` : ''}
         <div class="pie__fin">
           <span>© ${new Date().getFullYear()} ${esc(D.identidad ? D.identidad.nombre : 'Club de Leones Temuco Antumalal')}. Todos los derechos reservados. · <a class="pie__admin" href="admin.html">Panel del club</a></span>
           <button class="pie__arriba" id="arriba">Volver arriba <i>${flecha(14)}</i></button>

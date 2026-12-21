@@ -111,7 +111,7 @@ function cabeza({ titulo, descripcion, canonica, imagen, tipo = 'article', json,
 </header>
 `;
 }
-const pie = `<footer><div class="wrap"><span>${CLUB} · Distrito T-4 · Nosotros Servimos</span><span><a href="/voluntariado-temuco.html">Voluntariado en Temuco</a> · <a href="/">Ir al sitio principal</a></span></div></footer>
+const pie = `<footer><div class="wrap"><span>${CLUB} · Distrito T-4 · Nosotros Servimos</span><span>${JSON.parse(leer('data/guias.json')).map((g) => `<a href="/guias/${g.id}.html">${g.enlace}</a> · `).join('')}<a href="/voluntariado-temuco.html">Voluntariado en Temuco</a> · <a href="/">Ir al sitio principal</a></span></div></footer>
 <script src="/assets/js/visitas.js?v=2" defer></script>
 </body>
 </html>
@@ -427,4 +427,82 @@ ${recientes.map((p) => `<li style="margin:.5rem 0"><a href="/terreno/${p.__slug}
   m = m.replace('  <!-- articulos:inicio -->', `  <!-- voluntariado:inicio -->\n  <url>\n    <loc>${url}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <!-- voluntariado:fin -->\n  <!-- articulos:inicio -->`);
   fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), m);
   console.log('Página de voluntariado lista.');
+}
+
+/* ───────── guías fijas: /guias/<id>.html ─────────
+   Respuestas a búsquedas frecuentes. Viven en data/guias.json (aparte del panel, para que un borrador no las pise).
+   También escribe assets/js/guias.js (enlaces al final de la portada) y llms.txt (resumen para asistentes de IA). */
+{
+  const guias = JSON.parse(leer('data/guias.json'));
+  const dirG = path.join(RAIZ, 'guias');
+  fs.mkdirSync(dirG, { recursive: true });
+  const h2 = (t) => `<h2 style="font:400 clamp(1.5rem,3vw,2rem)/1.15 var(--f-tit);margin:2.2rem 0 .8rem">${esc(t)}</h2>`;
+  const enlazar = (t) => esc(t).replace(/info@clta\.cl/g, '<a href="mailto:info@clta.cl">info@clta.cl</a>');
+  const hechos = new Set();
+  guias.forEach((g) => {
+    const url = `${SITIO}/guias/${g.id}.html`;
+    const org = { '@type': 'Organization', '@id': `${SITIO}/#club`, name: CLUB, url: `${SITIO}/` };
+    const json = [
+      { '@context': 'https://schema.org', '@type': 'Article', headline: corta(g.titulo, 110), description: g.resumen, inLanguage: 'es-CL',
+        datePublished: g.fecha, dateModified: g.fecha, image: [`${SITIO}/assets/img/compartir.jpg`], mainEntityOfPage: url, author: org,
+        publisher: { ...org, logo: { '@type': 'ImageObject', url: `${SITIO}/assets/img/lions-international.png` } },
+        ...(g.fuentes.length ? { citation: g.fuentes.map((f) => f.url) } : {}) },
+      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITIO}/` },
+        { '@type': 'ListItem', position: 2, name: g.titulo, item: url }] }
+    ];
+    let h = cabeza({ titulo: `${g.titulo} | Leones Temuco Antumalal`, descripcion: corta(g.resumen, 158), canonica: url, imagen: `${SITIO}/assets/img/compartir.jpg`, json, volver: ['/', 'Ir al sitio principal'] });
+    h += `<main>
+<section class="hero hero--simple"><div class="hero__txt wrap"><div class="chips"><span class="chip">Guía</span><span class="chip chip--l">Actualizada el ${esc(fechaLarga(g.fecha))}</span></div>
+<h1>${esc(g.titulo)}</h1>
+<p class="hero__bajada">${esc(g.resumen)}</p></div></section>
+<article class="relato estrecho">
+${g.secciones.map((s) => `${h2(s.h)}\n${s.p.map((t) => `<p>${enlazar(t)}</p>`).join('\n')}`).join('\n')}
+${h2('Preguntas frecuentes')}
+${g.faq.map((f) => `<h3 style="font:600 1.05rem/1.3 var(--f-txt);margin:1.4rem 0 .4rem">${esc(f.q)}</h3>\n<p>${enlazar(f.a)}</p>`).join('\n')}
+${g.fuentes.length ? `${h2('Fuentes')}\n<ul>${g.fuentes.map((f) => `<li><a href="${esc(f.url)}" rel="noopener" target="_blank">${esc(f.texto)}</a></li>`).join('')}</ul>` : ''}
+${h2('Otras guías')}
+<ul>${guias.filter((x) => x !== g).map((x) => `<li><a href="/guias/${x.id}.html">${esc(x.enlace)}</a></li>`).join('')}<li><a href="/voluntariado-temuco.html">Voluntariado en Temuco</a></li></ul>
+</article>
+<section class="unete estrecho"><div><h2>¿Quieres ser parte de esto?</h2><p>Escríbenos y te invitamos a nuestra próxima sesión.</p></div><a class="btn" href="/#unete">Súmate al club</a></section>
+</main>
+` + pie;
+    fs.writeFileSync(path.join(dirG, `${g.id}.html`), h);
+    hechos.add(`${g.id}.html`);
+  });
+  fs.readdirSync(dirG).filter((f) => f.endsWith('.html') && !hechos.has(f)).forEach((f) => fs.unlinkSync(path.join(dirG, f)));
+
+  let m = leer('sitemap.xml').replace(/\s*<!-- guias:inicio -->[\s\S]*?<!-- guias:fin -->/, '');
+  const bloqueG = ['  <!-- guias:inicio -->', ...guias.map((g) => `  <url>\n    <loc>${SITIO}/guias/${g.id}.html</loc>\n    <lastmod>${g.fecha}</lastmod>\n    <priority>0.8</priority>\n  </url>`), '  <!-- guias:fin -->'].join('\n');
+  fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), m.replace('</urlset>', `${bloqueG}\n</urlset>`));
+
+  const enlaces = [...guias.map((g) => [`/guias/${g.id}.html`, g.enlace]), ['/voluntariado-temuco.html', 'Voluntariado en Temuco']];
+  fs.writeFileSync(path.join(RAIZ, 'assets/js/guias.js'), `/* Lo genera scripts/generar-terrenos.mjs desde data/guias.json: no editar a mano. */\nwindow.GUIAS = ${JSON.stringify(enlaces)};\n`);
+  const lista = `<h2>Guías</h2>\n<ul>\n${enlaces.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join('\n')}\n</ul>\n<h2>Contacto</h2>`;
+  fs.writeFileSync(path.join(RAIZ, 'index.html'), leer('index.html').replace(/(<!-- portada-estatica:inicio -->[\s\S]*?)<h2>Contacto<\/h2>/, (_, antes) => antes + lista));
+
+  const C = D.contacto || {};
+  const txt = `# ${CLUB}
+
+> ${SOBRE}
+
+- Ciudad: Temuco, Región de La Araucanía, Chile
+- Fundación: 28 de marzo de 1983
+- Causas: ${(D.causas || []).map((c) => plano(c.titulo)).filter(Boolean).join(', ')}
+- Reuniones: ${plano(C.horario)}, ${plano(C.direccion)}
+- Contacto: ${C.email || 'info@clta.cl'}
+
+## Guías
+${guias.map((g) => `- [${g.titulo}](${SITIO}/guias/${g.id}.html): ${g.resumen}`).join('\n')}
+
+## Páginas principales
+- [Inicio](${SITIO}/)
+- [Voluntariado en Temuco](${SITIO}/voluntariado-temuco.html)
+- [Trabajo en terreno](${SITIO}/terreno/)
+- [Blog](${SITIO}/articulos.html)
+- [Noticias](${SITIO}/noticias.html)
+`;
+  fs.writeFileSync(path.join(RAIZ, 'llms.txt'), txt);
+  console.log(`Guías: ${guias.length}. llms.txt listo.`);
 }

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "que-es-el-club-de-leones",
+    "enlace": "¿Qué es el Club de Leones?",
+    "titulo": "¿Qué es el Club de Leones y qué hace en Temuco?",
+    "fecha": "2026-12-20",
+    "resumen": "El Club de Leones es una organización de voluntarios sin fines de lucro que ayuda a su comunidad. Forma parte de Lions Clubs International, fundada en 1917. En Temuco, el Club de Leones Temuco Antumalal sirve desde 1983.",
+    "secciones": [
+      { "h": "Qué es un Club de Leones", "p": [
+        "Un Club de Leones es un grupo de vecinas y vecinos que donan su tiempo para ayudar a quien lo necesita. Cada club es local: decide sus actividades según lo que pasa en su ciudad.",
+        "Todos los clubes comparten el lema «Nosotros Servimos» y pertenecen a Lions Clubs International, una red mundial de clubes de servicio fundada en 1917 por Melvin Jones, que hoy reúne a más de 1,4 millones de socios en unos 46.000 clubes de más de 200 países."
+      ] },
+      { "h": "A qué se dedican los Leones", "p": [
+        "Las causas en las que trabajamos son visión, diabetes, cáncer infantil, hambre, medio ambiente, juventud, auxilio en casos de desastre y otros servicios humanitarios."
+      ] },
+      { "h": "Qué hacemos en Temuco", "p": [
+        "El Club de Leones Temuco Antumalal se fundó el 28 de marzo de 1983. Entregamos cajas de alimentos, participamos en pesquisas y jornadas educativas de diabetes, acompañamos a Oncología Infantil del Hospital de Temuco y apoyamos a familias y adultos mayores.",
+        "Para financiar ese trabajo organizamos actividades solidarias, como nuestra paella anual."
+      ] },
+      { "h": "Cómo ser socio en Temuco", "p": [
+        "Se ingresa por presentación de un socio y aprobación del directorio. No hay cuota de incorporación, solo una cuota mensual que financia la operación del club. Si no conoces a ningún socio, escríbenos y te invitamos a una sesión.",
+        "Nos reunimos el 2° y 4° lunes de cada mes a las 20:30 horas, en el Centro de reuniones quincho Martin Lutero, en Temuco."
+      ] }
+    ],
+    "faq": [
+      { "q": "¿El Club de Leones es una religión o un partido político?", "a": "No. Es una organización de servicio voluntario sin fines de lucro." },
+      { "q": "¿Los socios reciben sueldo?", "a": "No. Ningún socio recibe remuneración. Lo recaudado en campañas va a los programas de servicio." },
+      { "q": "¿Hay un Club de Leones para jóvenes?", "a": "Sí. Los jóvenes entre 12 y 30 años pueden participar a través del programa Leo." }
+    ],
+    "fuentes": [ { "texto": "Lions Clubs International, sitio oficial", "url": "https://www.lionsclubs.org/es" } ]
+  },
+  {
+    "id": "como-ayudar-en-temuco",
+    "enlace": "Cómo ayudar en Temuco: donar y ser voluntario",
+    "titulo": "Cómo ayudar en Temuco: donaciones y voluntariado",
+    "fecha": "2026-12-20",
+    "resumen": "En Temuco puedes ayudar de cuatro formas: donando tu tiempo como voluntario, aportando a campañas y actividades solidarias, auspiciando con tu empresa o donando sangre. El Club de Leones Temuco Antumalal recibe consultas en info@clta.cl.",
+    "secciones": [
+      { "h": "Ser voluntario", "p": [
+        "No se necesita experiencia ni una profesión en particular; en nuestro club pedimos ser mayor de edad y tener disposición a servir. Escríbenos, ven a una de nuestras reuniones y súmate a la actividad que se acomode a tu tiempo."
+      ] },
+      { "h": "Donar o aportar a una campaña", "p": [
+        "Antes de juntar cosas, pregunta qué se necesita. Así la donación llega a quien le sirve y no se acumula lo que no se puede usar. Escríbenos a info@clta.cl y te contamos en qué campaña estamos.",
+        "También puedes apoyar participando en nuestras actividades solidarias, como la paella anual o las rifas."
+      ] },
+      { "h": "Auspiciar con tu empresa", "p": [
+        "Las empresas pueden auspiciar una campaña. Coordinamos el alcance del auspicio, la difusión de la marca en la actividad y la rendición del uso de los fondos."
+      ] },
+      { "h": "Si eres tú quien necesita ayuda", "p": [
+        "Escríbenos contando la situación y tus datos de contacto. Cada solicitud se revisa en sesión y, cuando corresponde, se verifica en terreno antes de resolver."
+      ] }
+    ],
+    "faq": [
+      { "q": "¿Dónde hacer voluntariado en Temuco?", "a": "Una opción es el Club de Leones Temuco Antumalal, que trabaja en salud, niñez, adultos mayores y apoyo a familias. Escribe a info@clta.cl." },
+      { "q": "¿Cuánto tiempo necesito para ser voluntario?", "a": "Cada persona aporta según su realidad. Quienes son socios participan en dos sesiones mensuales de unas dos horas, más los operativos y campañas que puedan apoyar." },
+      { "q": "¿A dónde va lo que se recauda?", "a": "A los programas de servicio. Los gastos administrativos se financian con las cuotas de los socios." }
+    ],
+    "fuentes": []
+  },
+  {
+    "id": "donar-sangre-en-temuco",
+    "enlace": "Dónde donar sangre en Temuco",
+    "titulo": "Dónde donar sangre en Temuco: Hospital Dr. Hernán Henríquez Aravena",
+    "fecha": "2026-12-20",
+    "resumen": "En Temuco puedes donar sangre en el Banco de Sangre del Hospital Dr. Hernán Henríquez Aravena, en el primer piso del edificio principal, Manuel Montt 115. Para agendar hora, llama al 45 255 8866 o al 45 255 6633.",
+    "secciones": [
+      { "h": "Dirección y horario", "p": [
+        "Banco de Sangre, 1er piso del edificio principal del Hospital Dr. Hernán Henríquez Aravena, Manuel Montt 115, Temuco.",
+        "El sitio del hospital informa atención de donantes de lunes a domingo y festivos, de 8:15 a 20:40 horas. Otras publicaciones han indicado horarios distintos, así que confirma por teléfono antes de ir."
+      ] },
+      { "h": "Antes de ir", "p": [
+        "El banco de sangre revisa en una entrevista si puedes donar ese día. Pregunta por los requisitos vigentes al agendar tu hora y lleva tu documento de identidad."
+      ] },
+      { "h": "Por qué lo contamos", "p": [
+        "La salud es una de las áreas en las que trabaja el Club de Leones Temuco Antumalal. No somos un banco de sangre ni agendamos horas: esta guía reúne la información pública del hospital para que llegues al lugar correcto."
+      ] }
+    ],
+    "faq": [
+      { "q": "¿Dónde se dona sangre en Temuco?", "a": "En el Banco de Sangre del Hospital Dr. Hernán Henríquez Aravena, Manuel Montt 115, primer piso del edificio principal." },
+      { "q": "¿Cómo agendo una hora para donar?", "a": "Llamando al 45 255 8866 o al 45 255 6633." }
+    ],
+    "fuentes": [ { "texto": "Banco de Sangre, Hospital Dr. Hernán Henríquez Aravena (consultado en diciembre de 2026)", "url": "https://www.hhha.cl/?page_id=2265" } ]
+  }
+]

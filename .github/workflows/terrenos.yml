@@ -8,6 +8,7 @@ on:
     paths:
       - 'data/contenido.json'
       - 'data/imagenes.json'
+      - 'data/guias.json'
       - 'scripts/generar-terrenos.mjs'
   workflow_dispatch:
 
@@ -29,13 +30,13 @@ jobs:
 
       - name: Publicar cambios
         run: |
-          if [[ -z "$(git status --porcelain terreno sitemap.xml assets/img/proyectos/gen index.html data/imagenes-archivos.json blog voluntariado-temuco.html)" ]]; then
+          if [[ -z "$(git status --porcelain terreno sitemap.xml assets/img/proyectos/gen index.html data/imagenes-archivos.json blog voluntariado-temuco.html guias llms.txt assets/js/guias.js)" ]]; then
             echo "Sin cambios en las páginas de terreno."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add terreno sitemap.xml assets/img/proyectos/gen index.html data/imagenes-archivos.json blog voluntariado-temuco.html
+          git add terreno sitemap.xml assets/img/proyectos/gen index.html data/imagenes-archivos.json blog voluntariado-temuco.html guias llms.txt assets/js/guias.js
           git commit -m "Páginas de terreno y sitemap actualizados"
           git pull --rebase
           git push

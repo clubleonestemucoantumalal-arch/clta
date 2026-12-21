@@ -593,6 +593,10 @@ a.dato:hover b { color: var(--oro); }
 .pie__redes { display: flex; flex-wrap: wrap; gap: .6rem; }
 .pie__redes a { padding: .7rem 1.2rem; border-radius: 99px; border: 1px solid var(--linea-n); font: 600 .88rem/1 var(--f-txt); color: #fff; transition: background .35s, color .35s, border-color .35s, transform .4s var(--ease); }
 .pie__redes a:hover { background: var(--oro); color: var(--noche); border-color: var(--oro); transform: translateY(-3px); }
+.pie__guias h2 { font: 400 1.5rem/1.2 var(--f-tit); color: var(--oro); margin-bottom: .9rem; }
+.pie__guias ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .7rem; list-style: none; padding: 0; margin: 0; }
+.pie__guias a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; height: 100%; padding: .9rem 1.1rem; border-radius: 14px; border: 1px solid var(--linea-n); background: rgba(3, 10, 31, .6); font: 600 .9rem/1.35 var(--f-txt); color: #fff; transition: border-color .3s, color .3s; }
+.pie__guias a:hover { border-color: var(--oro); color: var(--oro); }
 .pie__fin { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 1.6rem; border-top: 1px solid var(--linea-n); font-size: .84rem; color: var(--blanco-m); }
 .pie__admin { color: inherit; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color .3s, color .3s; }
 .pie__admin:hover { color: var(--oro); text-decoration-color: currentColor; }
