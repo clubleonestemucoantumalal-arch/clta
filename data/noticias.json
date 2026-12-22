@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T20:04:35.333Z",
+  "generado": "2026-12-22T03:42:00.754Z",
   "total": 24,
   "fuentes": [
     {
@@ -30,7 +30,7 @@
   ],
   "noticias": [
     {
-      "titulo": "Mantenerse cerca durante la recuperación",
+      "titulo": "Staying Close During Recovery",
       "resumen": "Clemens Hospital in Münster, Germany, treats children recovering from severe neurological conditions. Some families travel hundreds of kilometers to reach the hospital’s specialized rehabilitation unit, knowing a parent’s familiar",
       "enlace": "https://lionmagazine.org/articles/staying-close-during-recovery/",
       "fecha": "2026-12-04T14:00:34.000Z",
@@ -57,8 +57,8 @@
       "imagen": "https://leonest4.cl/uploads/publicaciones/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonism-20261108111217-06edc2.webp"
     },
     {
-      "titulo": "Aprender a vivir con diabetes",
-      "resumen": "La vida con diabetes tipo 1 (DT1) puede ser muy difícil para los niños. El nivel de responsabilidad requerido para controlar la enfermedad, incluido el control constante del azúcar en sangre, puede resultar extremadamente abrumado",
+      "titulo": "Learning to Live with Diabetes",
+      "resumen": "Life with type 1 diabetes (T1D) can be very difficult for children. The level of responsibility required for managing the disease, including constant blood sugar monitoring, can be extremely overwhelming for people so young. The D",
       "enlace": "https://lionmagazine.org/articles/learning-to-live-with-diabetes/",
       "fecha": "2026-11-06T14:00:38.000Z",
       "fuente": "LION Magazine",
@@ -84,8 +84,8 @@
       "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
-      "titulo": "Ampliar la atención de la vista en toda la India con una subvención de LCIF de 1,8 millones de dólares",
-      "resumen": "La vista de una persona afecta a casi todos los aspectos de su vida. Sin embargo, para muchas personas en toda la India, la atención oftalmológica de calidad sigue siendo de difícil acceso, especialmente en comunidades fuera de la",
+      "titulo": "Expanding Vision Care Across India with US$1.8 Million in LCIF Grant Funding",
+      "resumen": "A person’s sight affects almost every aspect of their life. Yet for many people across India, quality eye care remains difficult to access, especially in communities outside major cities. For instance, even though cataracts are tr",
       "enlace": "https://lionmagazine.org/articles/expanding-vision-care-across-india-with-us1-8-million-in-lcif-grant-funding/",
       "fecha": "2026-10-16T13:00:48.000Z",
       "fuente": "LION Magazine",
@@ -102,15 +102,6 @@
       "imagen": "https://www.ovejeronoticias.cl/wp-content/uploads/2026/10/donacionfrazadas.jpg"
     },
     {
-      "titulo": "Donación en Osorno: Club de Leones Pilmaiquén apoya a Comedor Solidario",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SQnNDNlB5OW43eEZMSkM1OEF0am9aQ3BVeEJDY2NvS2JGQ0MxOEV2djQ4UUdPdlB3czhQSmh0M19uaVhKaXdWanExU19FVnlhZTYtbG1GUEhzUkFUaWNXNWcwbXNRNS1vOE5EZzVDYm1jZWFraUxyQ1BR?oc=5",
-      "fecha": "2026-10-05T07:00:00.000Z",
-      "fuente": "Paislobo Prensa",
-      "tipo": "prensa",
-      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLsgdtXAVDgp3m7G9BoG_HORA9sNRy7mUlsYoAuFpiyAtdqB68bzeK5ava9FlkIabIbyZ9gvITdkURP6NToTPEWRtTxa6tMVd6zi6nHcOKE7GhkVTT3YLFc_T4iKZf_WAAVwOObNFUrfpJmfX9arixI9UD3sSCE9OJEDswwTy_JhLtinROKhmSz0SMi_0/s1600/PL_Prensa_01.jpg"
-    },
-    {
       "titulo": "Con profundo pesar despedimos al león César Sánchez Neira",
       "resumen": "Hoy despedimos a quien dejó una huella imborrable entre quienes tuvieron la dicha de conocerlo. Su recuerdo, sus enseñanzas y el cariño compartido permanecerán siempre en nuestros corazones.",
       "enlace": "https://leonest4.cl/noticias/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira",
@@ -120,8 +111,8 @@
       "imagen": "https://leonest4.cl/uploads/publicaciones/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira-20260926182519-1e7cac.webp"
     },
     {
-      "titulo": "La rápida respuesta de LCIF al ébola",
-      "resumen": "La República Democrática del Congo (RDC) se enfrenta al brote de ébola de más rápido crecimiento jamás registrado. Hasta el 28 de julio, se han confirmado miles de casos, incluidas más de 1.500 muertes. El brote es causado por la ",
+      "titulo": "LCIF’s Rapid Response to Ebola",
+      "resumen": "The Democratic Republic of the Congo (DRC) is facing the fastest-growing Ebola outbreak ever recorded. As of July 28, thousands of cases have been confirmed, including over 1,500 deaths. The outbreak is caused by the rare Bundibug",
       "enlace": "https://lionmagazine.org/articles/lcifs-rapid-response-to-ebola/",
       "fecha": "2026-09-18T14:00:25.000Z",
       "fuente": "LION Magazine",
@@ -129,8 +120,8 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/09/5B7A1170-1-300x200.jpg"
     },
     {
-      "titulo": "Los Leones crean un espacio más seguro para los niños que luchan contra el cáncer",
-      "resumen": "El Departamento de Inmunohematología y Trasplante de Células Madre del Centro Nacional de Trasplante de Médula Ósea (CNGMO) en Túnez es una de las principales instalaciones oncológicas del norte de África. Cada año, el centro brin",
+      "titulo": "Lions Create a Safer Space for Children Battling Cancer",
+      "resumen": "The Immuno-Hematology and Stem Cell Transplantation Department at the National Bone Marrow Transplantation Center (CNGMO) in Tunis is one of the leading cancer facilities in North Africa. Each year, the center provides 6,000 consu",
       "enlace": "https://lionmagazine.org/articles/lions-create-a-safer-space-for-children-battling-cancer/",
       "fecha": "2026-09-16T14:00:04.000Z",
       "fuente": "LION Magazine",
@@ -138,7 +129,7 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/09/Screenshot-2026-08-27-083031-247x300.jpg"
     },
     {
-      "titulo": "Estamos arraigados en el servicio",
+      "titulo": "We are Rooted in Service",
       "resumen": "Dear Lion, Service is the foundation of our organization and at the heart of who we are as Lions. Every day, in communities around the world, we bring kindness, compassion and support to those who need it most. Our shared commitme",
       "enlace": "https://lionmagazine.org/articles/we-are-rooted-in-service/",
       "fecha": "2026-08-12T12:36:34.000Z",
@@ -226,6 +217,15 @@
       "fuente": "Radio Viaducto Collipulli",
       "tipo": "prensa",
       "imagen": "assets/img/noticias-respaldo.jpg"
+    },
+    {
+      "titulo": "Clubes de Leones de todo el país visitaron el Centro de Rehabilitación",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXpjMXg1WnlkaWw3ZXNCVll1TlFVeERQVVBzQlVtZG9NR0dZako3cU5LVHVxdFlGS2pvRFo5VWRXbGlUd2NSb2drZEJlU2dtUjJVM0ZWczFLaDdxMGpYQ3JoQXUtcTJkZExMbU5sSmE0RDlWbUJRYlZzMDMwV3pkVnEwNDB0d1ByRU91a2JtSnJKUV9uSldiekwzNFk3eUVyd2pSdDV3amlYZjFBa0E?oc=5",
+      "fecha": "2023-11-05T07:00:00.000Z",
+      "fuente": "La Prensa Austral",
+      "tipo": "prensa",
+      "imagen": "https://cdn.lpa.cl/2023/11/25VISITA-CENTRO-DE-REHABILITACION-667x400.jpg"
     },
     {
       "titulo": "Ley declara el 24 de abril como el Día del Leonismo Chileno",
