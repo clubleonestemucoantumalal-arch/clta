@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T03:07:37.035Z",
+  "generado": "2026-12-23T17:45:11.393Z",
   "total": 24,
   "fuentes": [
     {
@@ -73,6 +73,15 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/11/panamadiabetes1-300x200.jpg"
+    },
+    {
+      "titulo": "CARTEL DE LA PAZ, UN CONCURSO INSIGNIA PARA LOS CLUBES DE LEONES",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fOTZiYnJWT3MxTDlWVGZibDBpN1J1RGFOTWdRVFY5MWlkLTZ5ZGQwTE5CUldmdmxGTzhKSEF5azRJMmZFcV9fZUppWDhQUnpYY2RLN0Z6djlQWFBudXFSSVdvWHFRai1yaVJMX2xlOVhuR1NPSnpjSw?oc=5",
+      "fecha": "2026-11-03T08:00:00.000Z",
+      "fuente": "Radio Polar",
+      "tipo": "prensa",
+      "imagen": "https://media.cms-mspress.com/tenant/658d9f90f0909def6c18fa2c/mediaLibrary/photo/91d66238-9d09-4b81-be6a-cc58055ebdb2-extra-large-standard-q100.jpeg"
     },
     {
       "titulo": "Pianista Roberto Bravo ofrecerá concierto en apoyo a la obra social del Club de Leones Temuco Antumalal",
@@ -160,7 +169,7 @@
       "resumen": "",
       "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdld1VW5TLTNXV21aWXNta19oZ216LXNBR3Jxazh5V01ibXBRSXJtcVZWREMzclFicEwyMENKWjd3bWtwQ0luZkpVWUZxNWM3ZHIyOWVTZUhFMjRmVElmTFNjeUg4aXRNaFFlYmNNcUlFM25YUUYwdmF3aUJFaVQwaVVNcHRCOFZvVWViQktsOVhCTmVzWm1kb2xaUmZzdHBJNkZDRURtQ0xPQ1A5NTVIS1Fmbw?oc=5",
       "fecha": "2026-07-13T07:00:00.000Z",
-      "fuente": "Araucanía Noticias Temuco",
+      "fuente": "araucanianoticias.cl",
       "tipo": "prensa",
       "imagen": "https://araucanianoticias.cl/wp-content/uploads/2026/07/luchin-3-thumb.jpg"
     },
@@ -199,15 +208,6 @@
       "fuente": "Universidad de La Frontera",
       "tipo": "prensa",
       "imagen": "https://www.ufro.cl/wp-content/uploads/2026/05/UFRO-Club-Leones.webp"
-    },
-    {
-      "titulo": "Conoce la labor de los Clubes de Leones y lo que trae la próxima convención nacional",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJ6OVN3YXlOTWtWc2JmZTFMbEcxbEZSRXdBejAySTBkRUFPLTQwNkxzeDBlNTFSUWRndFE1cVVvNXpvZWJ6UzdqYVc5M2ljaTVoOWlneDBGSnBiM3g1X05KY1NCbkJhbDNwLVNzTFVBbS1CT3FKckk1Tl9pLXZGYXZvVXVsbEs1Mm5Ram5FY2FzSlVLWjZrS1czWHNPT1FfbGE2NGtFV2ZSdndoSFB6cDFaUWtLSUJHWHJBV254bkxDSzhnTWpxYnRGLVROdmU1MnVRNFg5QQ?oc=5",
-      "fecha": "2025-05-09T07:00:00.000Z",
-      "fuente": "Canal 9 Bío Bío Televisión",
-      "tipo": "prensa",
-      "imagen": "https://media.canal9.cl/2025/05/CLUB-DE-LEONES-768x432.jpeg"
     },
     {
       "titulo": "DÍA DEL LEONISMO CHILENO",
