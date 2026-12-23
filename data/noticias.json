@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-22T17:51:29.987Z",
-  "total": 22,
+  "generado": "2026-12-23T03:07:37.035Z",
+  "total": 24,
   "fuentes": [
     {
       "nombre": "Distrito T4",
@@ -30,13 +30,22 @@
   ],
   "noticias": [
     {
-      "titulo": "Mantenerse cerca durante la recuperación",
+      "titulo": "Staying Close During Recovery",
       "resumen": "Clemens Hospital in Münster, Germany, treats children recovering from severe neurological conditions. Some families travel hundreds of kilometers to reach the hospital’s specialized rehabilitation unit, knowing a parent’s familiar",
       "enlace": "https://lionmagazine.org/articles/staying-close-during-recovery/",
       "fecha": "2026-12-04T14:00:34.000Z",
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/12/Blick-von-der-Strase-aus-1-300x225.jpg"
+    },
+    {
+      "titulo": "¡La solidaridad no tiene fronteras ni distancias!",
+      "resumen": "Un recorrido por Puerto Natales, Punta Arenas, Porvenir y Puerto Williams busca movilizar a la comunidad regional para apoyar la 39ª Edición de las Jornadas por la Rehabilitación en Magallanes.",
+      "enlace": "https://leonest4.cl/noticias/la-solidaridad-no-tiene-fronteras-ni-distancias",
+      "fecha": "2026-11-18T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/la-solidaridad-no-tiene-fronteras-ni-distancias-20261118160726-a438a9.webp"
     },
     {
       "titulo": "Solidaridad sin fronteras: Clubes de Leones de Argentina, Chile y Mercedes se unen para ayudar a la Escuela Nº 104",
@@ -48,22 +57,22 @@
       "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
-      "titulo": "Aprender a vivir con diabetes",
-      "resumen": "La vida con diabetes tipo 1 (DT1) puede ser muy difícil para los niños. El nivel de responsabilidad requerido para controlar la enfermedad, incluido el control constante del azúcar en sangre, puede resultar extremadamente abrumado",
+      "titulo": "Nancy Echeverría Silva: una vida de compromiso con el Leonismo",
+      "resumen": "El Distrito T-4 recuerda con cariño y gratitud a quien dedicó parte importante de su vida al servicio leonístico, dejando un valioso legado en el Club de Leones Valdivia Isla Teja.",
+      "enlace": "https://leonest4.cl/noticias/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonismo",
+      "fecha": "2026-11-08T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonism-20261108111217-06edc2.webp"
+    },
+    {
+      "titulo": "Learning to Live with Diabetes",
+      "resumen": "Life with type 1 diabetes (T1D) can be very difficult for children. The level of responsibility required for managing the disease, including constant blood sugar monitoring, can be extremely overwhelming for people so young. The D",
       "enlace": "https://lionmagazine.org/articles/learning-to-live-with-diabetes/",
       "fecha": "2026-11-06T14:00:38.000Z",
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/11/panamadiabetes1-300x200.jpg"
-    },
-    {
-      "titulo": "Roberto Bravo ofrecerá concierto en apoyo a la obra social del Club de Leones Temuco Antumalal",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVlB6Z01YbHlxQmVxejJ1ZkpxbWFKZ1E1eG9hRGJlVlY3ODlMTC1oeHpjYXAtMkU4aDREREk2anZBMFZtVll1VEliejB3ZmNlZDY2ZV96Uk4zTkxiLWlmdVJzMUR3SEVQWExSMnJuNHpGdEwySTl2bW93TU1nVXVlMWtqbHRLTjY5Ql9LbzRiZXFpMG95TmV2b21NREJaN0dSUTQ3ZjBrRkRwazFncDloYjdwSmItZjZKV0ZOWk4xcmM5V1phMEZrX0lyYnlzOFV2T19DRllyVjJ0Rms?oc=5",
-      "fecha": "2026-10-23T07:00:00.000Z",
-      "fuente": "lavozdepucon",
-      "tipo": "prensa",
-      "imagen": "https://us-mia-1.linodeobjects.com/lavozdepucon/2026/10/ggOY42eK-roberto_bravo-986x600.png"
     },
     {
       "titulo": "Pianista Roberto Bravo ofrecerá concierto en apoyo a la obra social del Club de Leones Temuco Antumalal",
@@ -75,8 +84,17 @@
       "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
-      "titulo": "Ampliar la atención de la vista en toda la India con una subvención de LCIF de 1,8 millones de dólares",
-      "resumen": "La vista de una persona afecta a casi todos los aspectos de su vida. Sin embargo, para muchas personas en toda la India, la atención oftalmológica de calidad sigue siendo de difícil acceso, especialmente en comunidades fuera de la",
+      "titulo": "Roberto Bravo ofrecerá concierto en apoyo a la obra social del Club de Leones Temuco Antumalal",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVlB6Z01YbHlxQmVxejJ1ZkpxbWFKZ1E1eG9hRGJlVlY3ODlMTC1oeHpjYXAtMkU4aDREREk2anZBMFZtVll1VEliejB3ZmNlZDY2ZV96Uk4zTkxiLWlmdVJzMUR3SEVQWExSMnJuNHpGdEwySTl2bW93TU1nVXVlMWtqbHRLTjY5Ql9LbzRiZXFpMG95TmV2b21NREJaN0dSUTQ3ZjBrRkRwazFncDloYjdwSmItZjZKV0ZOWk4xcmM5V1phMEZrX0lyYnlzOFV2T19DRllyVjJ0Rms?oc=5",
+      "fecha": "2026-10-23T07:00:00.000Z",
+      "fuente": "lavozdepucon",
+      "tipo": "prensa",
+      "imagen": "https://us-mia-1.linodeobjects.com/lavozdepucon/2026/10/ggOY42eK-roberto_bravo-986x600.png"
+    },
+    {
+      "titulo": "Expanding Vision Care Across India with US$1.8 Million in LCIF Grant Funding",
+      "resumen": "A person’s sight affects almost every aspect of their life. Yet for many people across India, quality eye care remains difficult to access, especially in communities outside major cities. For instance, even though cataracts are tr",
       "enlace": "https://lionmagazine.org/articles/expanding-vision-care-across-india-with-us1-8-million-in-lcif-grant-funding/",
       "fecha": "2026-10-16T13:00:48.000Z",
       "fuente": "LION Magazine",
@@ -93,7 +111,16 @@
       "imagen": "https://www.ovejeronoticias.cl/wp-content/uploads/2026/10/donacionfrazadas.jpg"
     },
     {
-      "titulo": "La rápida respuesta de LCIF al ébola",
+      "titulo": "Con profundo pesar despedimos al león César Sánchez Neira",
+      "resumen": "Hoy despedimos a quien dejó una huella imborrable entre quienes tuvieron la dicha de conocerlo. Su recuerdo, sus enseñanzas y el cariño compartido permanecerán siempre en nuestros corazones.",
+      "enlace": "https://leonest4.cl/noticias/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira",
+      "fecha": "2026-09-26T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira-20260926182519-1e7cac.webp"
+    },
+    {
+      "titulo": "LCIF’s Rapid Response to Ebola",
       "resumen": "The Democratic Republic of the Congo (DRC) is facing the fastest-growing Ebola outbreak ever recorded. As of July 28, thousands of cases have been confirmed, including over 1,500 deaths. The outbreak is caused by the rare Bundibug",
       "enlace": "https://lionmagazine.org/articles/lcifs-rapid-response-to-ebola/",
       "fecha": "2026-09-18T14:00:25.000Z",
@@ -102,8 +129,8 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/09/5B7A1170-1-300x200.jpg"
     },
     {
-      "titulo": "Los Leones crean un espacio más seguro para los niños que luchan contra el cáncer",
-      "resumen": "El Departamento de Inmunohematología y Trasplante de Células Madre del Centro Nacional de Trasplante de Médula Ósea (CNGMO) en Túnez es una de las principales instalaciones oncológicas del norte de África. Cada año, el centro brin",
+      "titulo": "Lions Create a Safer Space for Children Battling Cancer",
+      "resumen": "The Immuno-Hematology and Stem Cell Transplantation Department at the National Bone Marrow Transplantation Center (CNGMO) in Tunis is one of the leading cancer facilities in North Africa. Each year, the center provides 6,000 consu",
       "enlace": "https://lionmagazine.org/articles/lions-create-a-safer-space-for-children-battling-cancer/",
       "fecha": "2026-09-16T14:00:04.000Z",
       "fuente": "LION Magazine",
@@ -111,7 +138,7 @@
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/09/Screenshot-2026-08-27-083031-247x300.jpg"
     },
     {
-      "titulo": "Estamos arraigados en el servicio",
+      "titulo": "We are Rooted in Service",
       "resumen": "Dear Lion, Service is the foundation of our organization and at the heart of who we are as Lions. Every day, in communities around the world, we bring kindness, compassion and support to those who need it most. Our shared commitme",
       "enlace": "https://lionmagazine.org/articles/we-are-rooted-in-service/",
       "fecha": "2026-08-12T12:36:34.000Z",
@@ -136,15 +163,6 @@
       "fuente": "Araucanía Noticias Temuco",
       "tipo": "prensa",
       "imagen": "https://araucanianoticias.cl/wp-content/uploads/2026/07/luchin-3-thumb.jpg"
-    },
-    {
-      "titulo": "En una emotiva ceremonia de Transmisión de Mando, el Club de Leones Puerto Varas Los Colonos dio término al período leonístico 2025–2026, ocasión en la que la León Verónica Carvajal entregó la Presidencia destacando un año de intenso trabajo y ser",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yakgwRTJIQkFsazJ6bXJwT2JaZVNWcmpGNDdZeDdEdzZRT2ViZVA5RjJTZ24tQkVIN29TTjNpZEpqVDd5MVh6VWFpQzlTbkZqRmc?oc=5",
-      "fecha": "2026-07-04T07:00:00.000Z",
-      "fuente": "Instagram",
-      "tipo": "prensa",
-      "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
       "titulo": "Subsecretario de Redes Asistenciales Julio Montt y director nacional de FONASA visitaron los Centros de Rehabilitación Club de Leones Cruz del Sur",
