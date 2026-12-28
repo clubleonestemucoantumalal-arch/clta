@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-27T17:17:08.007Z",
-  "total": 20,
+  "generado": "2026-12-28T02:41:42.747Z",
+  "total": 24,
   "fuentes": [
     {
       "nombre": "Distrito T4",
@@ -37,6 +37,24 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/12/Blick-von-der-Strase-aus-1-300x225.jpg"
+    },
+    {
+      "titulo": "¡La solidaridad no tiene fronteras ni distancias!",
+      "resumen": "Un recorrido por Puerto Natales, Punta Arenas, Porvenir y Puerto Williams busca movilizar a la comunidad regional para apoyar la 39ª Edición de las Jornadas por la Rehabilitación en Magallanes.",
+      "enlace": "https://leonest4.cl/noticias/la-solidaridad-no-tiene-fronteras-ni-distancias",
+      "fecha": "2026-11-18T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/la-solidaridad-no-tiene-fronteras-ni-distancias-20261118160726-a438a9.webp"
+    },
+    {
+      "titulo": "Nancy Echeverría Silva: una vida de compromiso con el Leonismo",
+      "resumen": "El Distrito T-4 recuerda con cariño y gratitud a quien dedicó parte importante de su vida al servicio leonístico, dejando un valioso legado en el Club de Leones Valdivia Isla Teja.",
+      "enlace": "https://leonest4.cl/noticias/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonismo",
+      "fecha": "2026-11-08T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonism-20261108111217-06edc2.webp"
     },
     {
       "titulo": "Learning to Live with Diabetes",
@@ -100,6 +118,24 @@
       "fuente": "OvejeroNoticias",
       "tipo": "prensa",
       "imagen": "https://www.ovejeronoticias.cl/wp-content/uploads/2026/10/donacionfrazadas.jpg"
+    },
+    {
+      "titulo": "Donación en Osorno: Club de Leones Pilmaiquén apoya a Comedor Solidario",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SQnNDNlB5OW43eEZMSkM1OEF0am9aQ3BVeEJDY2NvS2JGQ0MxOEV2djQ4UUdPdlB3czhQSmh0M19uaVhKaXdWanExU19FVnlhZTYtbG1GUEhzUkFUaWNXNWcwbXNRNS1vOE5EZzVDYm1jZWFraUxyQ1BR?oc=5",
+      "fecha": "2026-10-05T07:00:00.000Z",
+      "fuente": "Paislobo Prensa",
+      "tipo": "prensa",
+      "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLsgdtXAVDgp3m7G9BoG_HORA9sNRy7mUlsYoAuFpiyAtdqB68bzeK5ava9FlkIabIbyZ9gvITdkURP6NToTPEWRtTxa6tMVd6zi6nHcOKE7GhkVTT3YLFc_T4iKZf_WAAVwOObNFUrfpJmfX9arixI9UD3sSCE9OJEDswwTy_JhLtinROKhmSz0SMi_0/s1600/PL_Prensa_01.jpg"
+    },
+    {
+      "titulo": "Con profundo pesar despedimos al león César Sánchez Neira",
+      "resumen": "Hoy despedimos a quien dejó una huella imborrable entre quienes tuvieron la dicha de conocerlo. Su recuerdo, sus enseñanzas y el cariño compartido permanecerán siempre en nuestros corazones.",
+      "enlace": "https://leonest4.cl/noticias/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira",
+      "fecha": "2026-09-26T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira-20260926182519-1e7cac.webp"
     },
     {
       "titulo": "LCIF’s Rapid Response to Ebola",
