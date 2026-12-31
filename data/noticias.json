@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-31T03:26:54.731Z",
-  "total": 18,
+  "generado": "2026-12-31T18:26:22.754Z",
+  "total": 24,
   "fuentes": [
     {
       "nombre": "Distrito T4",
@@ -37,6 +37,33 @@
       "fuente": "LION Magazine",
       "tipo": "oficial",
       "imagen": "https://lionmagazine.org/wp-content/uploads/2026/12/Blick-von-der-Strase-aus-1-300x225.jpg"
+    },
+    {
+      "titulo": "¡La solidaridad no tiene fronteras ni distancias!",
+      "resumen": "Un recorrido por Puerto Natales, Punta Arenas, Porvenir y Puerto Williams busca movilizar a la comunidad regional para apoyar la 39ª Edición de las Jornadas por la Rehabilitación en Magallanes.",
+      "enlace": "https://leonest4.cl/noticias/la-solidaridad-no-tiene-fronteras-ni-distancias",
+      "fecha": "2026-11-18T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/la-solidaridad-no-tiene-fronteras-ni-distancias-20261118160726-a438a9.webp"
+    },
+    {
+      "titulo": "Solidaridad sin fronteras: Clubes de Leones de Argentina, Chile y Mercedes se unen para ayudar a la Escuela Nº 104",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RGFZSjVwQWVPaVl2Nm1mR1FDMWQyeTZCZklWVHg4RGN3eXA4MFg3SklucHJ0eldsY25wSnVoY1J1c01wV2dYX21PZ0tVcEpqZDlic1FTcXZHdw?oc=5",
+      "fecha": "2026-11-11T08:00:00.000Z",
+      "fuente": "AGESOR",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
+    },
+    {
+      "titulo": "Nancy Echeverría Silva: una vida de compromiso con el Leonismo",
+      "resumen": "El Distrito T-4 recuerda con cariño y gratitud a quien dedicó parte importante de su vida al servicio leonístico, dejando un valioso legado en el Club de Leones Valdivia Isla Teja.",
+      "enlace": "https://leonest4.cl/noticias/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonismo",
+      "fecha": "2026-11-08T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/nancy-echeverria-silva-una-vida-de-compromiso-con-el-leonism-20261108111217-06edc2.webp"
     },
     {
       "titulo": "Learning to Live with Diabetes",
@@ -84,6 +111,15 @@
       "imagen": "https://www.ovejeronoticias.cl/wp-content/uploads/2026/10/donacionfrazadas.jpg"
     },
     {
+      "titulo": "Con profundo pesar despedimos al león César Sánchez Neira",
+      "resumen": "Hoy despedimos a quien dejó una huella imborrable entre quienes tuvieron la dicha de conocerlo. Su recuerdo, sus enseñanzas y el cariño compartido permanecerán siempre en nuestros corazones.",
+      "enlace": "https://leonest4.cl/noticias/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira",
+      "fecha": "2026-09-26T12:00:00.000Z",
+      "fuente": "Distrito T4",
+      "tipo": "oficial",
+      "imagen": "https://leonest4.cl/uploads/publicaciones/con-profundo-pesar-despedimos-al-leon-cesar-sanchez-neira-20260926182519-1e7cac.webp"
+    },
+    {
       "titulo": "LCIF’s Rapid Response to Ebola",
       "resumen": "The Democratic Republic of the Congo (DRC) is facing the fastest-growing Ebola outbreak ever recorded. As of July 28, thousands of cases have been confirmed, including over 1,500 deaths. The outbreak is caused by the rare Bundibug",
       "enlace": "https://lionmagazine.org/articles/lcifs-rapid-response-to-ebola/",
@@ -127,6 +163,33 @@
       "fuente": "araucanianoticias.cl",
       "tipo": "prensa",
       "imagen": "https://araucanianoticias.cl/wp-content/uploads/2026/07/luchin-3-thumb.jpg"
+    },
+    {
+      "titulo": "En una emotiva ceremonia de Transmisión de Mando, el Club de Leones Puerto Varas Los Colonos dio término al período leonístico 2025–2026, ocasión en la que la León Verónica Carvajal entregó la Presidencia destacando un año de intenso trabajo y ser",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yakgwRTJIQkFsazJ6bXJwT2JaZVNWcmpGNDdZeDdEdzZRT2ViZVA5RjJTZ24tQkVIN29TTjNpZEpqVDd5MVh6VWFpQzlTbkZqRmc?oc=5",
+      "fecha": "2026-07-04T07:00:00.000Z",
+      "fuente": "Instagram",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
+    },
+    {
+      "titulo": "Subsecretario de Redes Asistenciales Julio Montt y director nacional de FONASA visitaron los Centros de Rehabilitación Club de Leones Cruz del Sur",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDBXNFJvaTgyZDNLODVFcjBKMlJTTkl1eUswWFlIN1k5ZjJBYU1GVndGLU5haXRhd05vZzFMUUdDZ3Q2MVlMZVBIclN1VXcyRzk0Z0pJQU5HbVF4d3dZc284aEQyRTJoSVFHZFF4Q25XbF9Hb29pVE5jSlY5cFdUYTlZR3VHVFJOV25yaHItQjg3a0tZWFNveVFrTkR1VHA5SVR1YjhVMkN0WWk4RjVFUENnWU5QSDV3ei0zUFJ1ODllYnAzRTVjNFZVaWwzR01ROUsyaWdhbWdac25yTm9hSno3Zm5TdzBsenZGanNYQ1lKQzhOVjkwZklDS19Udw?oc=5",
+      "fecha": "2026-07-03T07:00:00.000Z",
+      "fuente": "Ministerio de Salud de Chile",
+      "tipo": "prensa",
+      "imagen": "https://www.minsal.cl/wp-content/uploads/2026/07/8Q7A6144-scaled.jpg"
+    },
+    {
+      "titulo": "SE CUMPLEN 109 AÑOS DESDE LA FUNDACION DE LIONS INTERNATIONAL",
+      "resumen": "",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFQydERzN3RiVjdTVFFyeTlNdFVndzVHby1najZ0aEVWVVpLTlI3UFhBdjUwd3pacmtwNEczWWJqeWk5TkVUdW4wUFlCSGdycHd5LXEwMzd0NU9oTWRqT2EwbWNManFwWnVqS3BXTzBGaFlXdUNGV2g4ejJRMG5fNDQtQTRSa2w5TXpMeHBCUV9VM2ZtNkw4WEF6dVNIVm8?oc=5",
+      "fecha": "2026-06-07T07:00:00.000Z",
+      "fuente": "Radio Viaducto Collipulli",
+      "tipo": "prensa",
+      "imagen": "assets/img/noticias-respaldo.jpg"
     },
     {
       "titulo": "El mejor Regalo para mamá: Leones presentan a Roberto Bravo en el Municipal",
@@ -181,15 +244,6 @@
       "fuente": "home.doe.cl",
       "tipo": "prensa",
       "imagen": "https://actualidadjuridica.doe.cl/wp-content/uploads/2022/07/shutterstock_1607267161.jpg"
-    },
-    {
-      "titulo": "Sede Puerto Montt: Centro Clínico y Comunitario de la UACh recibió a gobernador distrital del Leonismo",
-      "resumen": "",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTZITmpjY1FTME9XakZWN1ZTN2tfMkY1NkdNY0xjeXR0TE5IaDlKVEJ2UTNPZ0N2a3dRMDI2d3hUN2J3bzdJLXV4azBGcEpkUkhENTMyOHFxUzByeTZ5aHBaTlZrM0NJMGxNNkJTVU1TX2tIdy1PYVNlbWhuNW1oLVZyQUY3YVYzRGR0MHRVTW00azIteUNoOU5CQmNNaGREUEhmc3hremNHWVlaSlU5anI2eFVYV2QwOEk4RHhoTDdyTmM?oc=5",
-      "fecha": "2021-11-30T08:00:00.000Z",
-      "fuente": "Universidad Austral de Chile",
-      "tipo": "prensa",
-      "imagen": "assets/img/noticias-respaldo.jpg"
     }
   ]
 }
